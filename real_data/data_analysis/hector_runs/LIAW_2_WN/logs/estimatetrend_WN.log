@@ -1,0 +1,53 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/LIAW_2_WN.mom
+Number of observations+gaps: 6568
+Percentage of gaps         : 5.71
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 4.50198 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-18104.968
+k         =7 + 0 + 1 = 8
+AIC       =36225.935
+BIC       =36279.785
+RMLE      =-18094.208
+BIC_c     =36331.464
+ln_det_I  =49.680
+ln_det_HH =71.198
+
+STD of the driving noise: 4.502
+bias : 251.305 +/- 0.096 mm (at 2017/10/6, 12:0:0.000)
+trend: -0.558 +/- 0.020 mm/year
+cos  365.250 : 0.729386 +/- 0.080822 mm
+sin  365.250 : 2.190937 +/- 0.081059 mm
+amp  365.250 : 2.310577 +/- 0.080916 mm
+pha  365.250 : 71.619931 +/- 1.998704 degrees
+cos  182.625 : -0.317481 +/- 0.080962 mm
+sin  182.625 : -0.649631 +/- 0.080888 mm
+amp  182.625 : 0.727603 +/- 0.080668 mm
+pha  182.625 : -116.149493 +/- 6.414574 degrees
+offset at 58923.2000 :   -2.59 +/-  0.22 mm
+--> ./mom_files/LIAW_2_WN.mom
+Total computing time: 0.00000 sec

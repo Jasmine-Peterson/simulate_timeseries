@@ -1,0 +1,59 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/HOB2_1_WN.mom
+Number of observations+gaps: 11764
+Percentage of gaps         : 8.075
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.87512 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-22142.868
+k         =13 + 0 + 1 = 14
+AIC       =44313.737
+BIC       =44415.777
+RMLE      =-22134.210
+BIC_c     =44521.641
+ln_det_I  =91.864
+ln_det_HH =109.182
+
+STD of the driving noise: 1.875
+bias : 57.839 +/- 0.128 mm (at 2010/8/19, 12:0:0.000)
+trend: 55.682 +/- 0.010 mm/year
+cos  365.250 : -2.323551 +/- 0.025439 mm
+sin  365.250 : -0.089141 +/- 0.025716 mm
+amp  365.250 : 2.325400 +/- 0.025577 mm
+pha  365.250 : -177.804540 +/- 0.625291 degrees
+cos  182.625 : 0.684790 +/- 0.025603 mm
+sin  182.625 : -0.015674 +/- 0.025482 mm
+amp  182.625 : 0.685446 +/- 0.025533 mm
+pha  182.625 : -1.307287 +/- 2.104197 degrees
+offset at 52361.4000 :    2.42 +/-  0.84 mm
+offset at 52366.4000 :   -0.71 +/-  0.84 mm
+offset at 53362.7000 :   -3.11 +/-  0.13 mm
+offset at 53647.6000 :   -1.50 +/-  0.13 mm
+offset at 54810.7000 :   -1.23 +/-  0.09 mm
+offset at 57713.7000 :   -1.45 +/-  0.09 mm
+offset at 59565.5000 :    0.04 +/-  0.08 mm
+--> ./mom_files/HOB2_1_WN.mom
+Total computing time: 1.00000 sec

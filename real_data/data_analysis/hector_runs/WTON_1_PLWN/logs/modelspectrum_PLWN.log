@@ -1,0 +1,14 @@
+
+************************************
+    modelspectrum, version 2.1
+************************************
+0) Powerlaw
+1) White
+Enter the standard deviation of the driving noise: Enter the sampling period in hours: Enter fraction for model Powerlaw: Enter fraction for model White: 
+Powerlaw:
+Enter value of fractional difference d:
+White:
+1) Linear or 2) logarithmic scaling of frequency?: Enter freq0 and freq1: freq0 : 1.2445e-08
+freq1 : 5.787e-06
+--> modelspectrum.out
+ModelSpectrum took 0 s

@@ -1,0 +1,63 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/WTON_0_GGM.mom
+Number of observations+gaps: 3723
+Percentage of gaps         : 2.605
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=7.120288e-09
+icount=42, z=1.461794e-20
+   44    0.31425 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 5369
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-5369.437
+k         =7 + 1 + 1 = 9
+AIC       =10756.873
+BIC       =10812.636
+RMLE      =-5357.963
+BIC_c     =10857.647
+ln_det_I  =43.011
+ln_det_HH =65.957
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 2.68560 mm/yr^0.15712
+d         =   0.3142 +/- 0.0122
+kappa     =  -0.6285 +/- 0.0244
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 1.06267
+bias : -594.476 +/- 0.307 mm (at 2021/8/29, 0:0:0.000)
+trend: 20.242 +/- 0.069 mm/year
+cos  365.250 : 2.517940 +/- 0.088942 mm
+sin  365.250 : -0.888186 +/- 0.088893 mm
+amp  365.250 : 2.671480 +/- 0.088893 mm
+pha  365.250 : -19.437043 +/- 1.879619 degrees
+cos  182.625 : -0.087993 +/- 0.071344 mm
+sin  182.625 : -0.230891 +/- 0.071418 mm
+amp  182.625 : 0.257656 +/- 0.069696 mm
+pha  182.625 : -110.964761 +/- 18.367830 degrees
+offset at 59373.6000 :    0.72 +/-  0.38 mm
+--> ./mom_files/WTON_0_GGM.mom
+Total computing time: 7.00000 sec

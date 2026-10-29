@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/RAVN_1_WN.mom
+Number of observations+gaps: 6036
+Percentage of gaps         : 3.463
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 6036
+Number of data used   N : 6036
+Number of segments    K : 7
+Length of segments    L : 1509
+U : 0.9267
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1239
+Total variance in signal (time domain): 1.399
+Total variance in signal (spectrum)   : 1.319
+freq0: 7.6700e-09
+freq1: 5.7832e-06
+--> estimatespectrum.out

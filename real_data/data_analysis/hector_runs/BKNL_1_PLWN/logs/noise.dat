@@ -1,0 +1,13 @@
+Noise models
+------------
+Powerlaw:
+fraction  = 0.58454
+sigma     = 2.54001 mm/yr^0.24066
+d         = 0.4813 +/- 0.0112
+kappa     = -0.9626 +/- 0.0225
+
+White:
+fraction  = 0.41546
+sigma     = 0.51757 mm
+No noise parameters to show
+

@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/8GRD_1_GGM.mom
+Number of observations+gaps: 1838
+Percentage of gaps         : 8.596
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=7.506225e-13
+icount=42, z=2.187893e-22
+   44    0.33423 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 3173
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-3173.091
+k         =6 + 1 + 1 = 8
+AIC       =6362.182
+BIC       =6405.595
+RMLE      =-3160.722
+BIC_c     =6435.701
+ln_det_I  =30.106
+ln_det_HH =54.844
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 4.27700 mm/yr^0.16711
+d         =   0.3342 +/- 0.0206
+kappa     =  -0.6685 +/- 0.0412
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 1.59550
+bias : -587.681 +/- 0.491 mm (at 2024/3/28, 12:0:0.000)
+trend: 57.443 +/- 0.185 mm/year
+cos  365.250 : -5.254516 +/- 0.209993 mm
+sin  365.250 : -1.358469 +/- 0.205111 mm
+amp  365.250 : 5.431250 +/- 0.207476 mm
+pha  365.250 : -165.515982 +/- 2.147591 degrees
+cos  182.625 : 1.244808 +/- 0.164263 mm
+sin  182.625 : 0.272447 +/- 0.166106 mm
+amp  182.625 : 1.285027 +/- 0.164477 mm
+pha  182.625 : 12.391437 +/- 7.442359 degrees
+--> ./mom_files/8GRD_1_GGM.mom
+Total computing time: 4.00000 sec

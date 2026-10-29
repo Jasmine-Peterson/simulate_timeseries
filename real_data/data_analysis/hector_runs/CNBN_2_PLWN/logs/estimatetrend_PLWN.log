@@ -1,0 +1,69 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/CNBN_2_PLWN.mom
+Number of observations+gaps: 3910
+Percentage of gaps         : 2.685
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=20, z=4.360011e-02
+icount=39, z=5.593792e-07
+icount=57, z=9.590644e-12
+icount=77, z=5.492618e-18
+   81    0.28886     0.37002 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.06e+04
+
+  Number of iterations = 81
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-10596.535
+k         =6 + 2 + 1 = 9
+AIC       =21211.070
+BIC       =21267.266
+RMLE      =-10577.783
+BIC_c     =21290.671
+ln_det_I  =23.404
+ln_det_HH =60.908
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.80787
+sigma     = 10.34294 mm/yr^0.18501
+d         = 0.3700 +/- 0.0133
+kappa     = -0.7400 +/- 0.0265
+
+White:
+fraction  = 0.19213
+sigma     = 1.69304 mm
+No noise parameters to show
+
+STD of the driving noise: 3.86250
+bias : 711.524 +/- 1.476 mm (at 2017/4/29, 12:0:0.000)
+trend: -1.037 +/- 0.212 mm/year
+cos  365.250 : 2.738823 +/- 0.355071 mm
+sin  365.250 : 0.861218 +/- 0.356850 mm
+amp  365.250 : 2.893190 +/- 0.354568 mm
+pha  365.250 : 17.511597 +/- 7.098699 degrees
+cos  182.625 : -0.165465 +/- 0.276320 mm
+sin  182.625 : 0.019884 +/- 0.276596 mm
+amp  182.625 : 0.377273 +/- 0.195696 mm
+pha  182.625 : 7.600750 +/- 126.336759 degrees
+--> ./mom_files/CNBN_2_PLWN.mom
+Total computing time: 3.00000 sec

@@ -1,0 +1,53 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/RAVN_0_WN.mom
+Number of observations+gaps: 6036
+Percentage of gaps         : 3.463
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.11370 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-8895.644
+k         =7 + 0 + 1 = 8
+AIC       =17807.288
+BIC       =17860.650
+RMLE      =-8894.769
+BIC_c     =17931.348
+ln_det_I  =68.697
+ln_det_HH =70.447
+
+STD of the driving noise: 1.114
+bias : 164.677 +/- 0.038 mm (at 2018/6/29, 12:0:0.000)
+trend: 35.917 +/- 0.005 mm/year
+cos  365.250 : 1.250198 +/- 0.020629 mm
+sin  365.250 : 0.102741 +/- 0.020693 mm
+amp  365.250 : 1.254582 +/- 0.020660 mm
+pha  365.250 : 4.701265 +/- 0.933259 degrees
+cos  182.625 : -0.126136 +/- 0.020648 mm
+sin  182.625 : -0.166404 +/- 0.020653 mm
+amp  182.625 : 0.209831 +/- 0.020599 mm
+pha  182.625 : -127.244689 +/- 5.662879 degrees
+offset at 57441.1000 :   -4.18 +/-  0.05 mm
+--> ./mom_files/RAVN_0_WN.mom
+Total computing time: 0.00000 sec

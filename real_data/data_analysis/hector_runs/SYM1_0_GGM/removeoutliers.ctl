@@ -1,0 +1,13 @@
+DataFile              SYM1_0_GGM.mom
+DataDirectory         ./obs_files
+OutputFile            ./pre_files/SYM1_0_GGM.mom
+interpolate           no
+seasonalsignal        yes
+halfseasonalsignal    yes
+estimateoffsets       yes
+estimatepostseismic   yes
+estimateslowslipevent yes
+ScaleFactor           1.0
+PhysicalUnit          mm
+IQ_factor             3
+JSON                  yes

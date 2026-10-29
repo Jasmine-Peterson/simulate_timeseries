@@ -1,0 +1,66 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/JAB2_0_PL.mom
+Number of observations+gaps: 6610
+Percentage of gaps         : 7.292
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=9.046126e-08
+icount=42, z=2.646978e-21
+   44    0.28599 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.106e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-11060.846
+k         =11 + 1 + 1 = 13
+AIC       =22147.693
+BIC       =22235.061
+RMLE      =-11039.918
+BIC_c     =22295.780
+ln_det_I  =50.719
+ln_det_HH =92.576
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 3.41553 mm/yr^0.14300
+d         = 0.2860 +/- 0.0084
+kappa     = -0.5720 +/- 0.0169
+
+STD of the driving noise: 1.4690
+bias : -314.525 +/- 0.832 mm (at 2017/9/15, 12:0:0.000)
+trend: 35.269 +/- 0.056 mm/year
+cos  365.250 : 2.167310 +/- 0.084262 mm
+sin  365.250 : 1.026620 +/- 0.084093 mm
+amp  365.250 : 2.399640 +/- 0.084151 mm
+pha  365.250 : 25.365142 +/- 1.993351 degrees
+cos  182.625 : -0.019873 +/- 0.068520 mm
+sin  182.625 : 0.172221 +/- 0.068880 mm
+amp  182.625 : 0.187721 +/- 0.065231 mm
+pha  182.625 : 95.628478 +/- 28.941714 degrees
+offset at 54798.7000 :   -3.32 +/-  0.73 mm
+offset at 54993.6000 :    1.22 +/-  0.53 mm
+offset at 55631.2000 :   -0.06 +/-  0.37 mm
+offset at 57468.2000 :    2.58 +/-  0.41 mm
+offset at 59953.2000 :    0.22 +/-  0.37 mm
+--> ./mom_files/JAB2_0_PL.mom
+Total computing time: 6.00000 sec

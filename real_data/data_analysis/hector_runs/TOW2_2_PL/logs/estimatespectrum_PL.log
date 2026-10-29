@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/TOW2_2_PL.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 6.342
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 11448
+Number of data used   N : 11448
+Number of segments    K : 7
+Length of segments    L : 2862
+U : 0.927
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.08993
+Total variance in signal (time domain): 29.79
+Total variance in signal (spectrum)   : 26.55
+freq0: 4.0441e-09
+freq1: 5.7870e-06
+--> estimatespectrum.out

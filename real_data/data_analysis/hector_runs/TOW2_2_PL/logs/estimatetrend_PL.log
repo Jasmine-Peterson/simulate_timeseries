@@ -1,0 +1,67 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TOW2_2_PL.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 6.342
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.065120e-08
+icount=42, z=4.669269e-20
+   44    0.24690 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 3.249e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-32487.326
+k         =12 + 1 + 1 = 14
+AIC       =65002.651
+BIC       =65104.572
+RMLE      =-32451.161
+BIC_c     =65152.099
+ln_det_I  =35.527
+ln_det_HH =107.856
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 10.36310 mm/yr^0.12345
+d         = 0.2469 +/- 0.0072
+kappa     = -0.4938 +/- 0.0143
+
+STD of the driving noise: 5.0020
+bias : 117.473 +/- 1.481 mm (at 2011/1/24, 12:0:0.000)
+trend: -0.874 +/- 0.099 mm/year
+cos  365.250 : 1.367434 +/- 0.183551 mm
+sin  365.250 : -0.793665 +/- 0.182952 mm
+amp  365.250 : 1.591725 +/- 0.182626 mm
+pha  365.250 : -30.179737 +/- 6.589096 degrees
+cos  182.625 : 0.514733 +/- 0.154567 mm
+sin  182.625 : -0.695989 +/- 0.154103 mm
+amp  182.625 : 0.879524 +/- 0.153060 mm
+pha  182.625 : -53.659182 +/- 10.272206 degrees
+offset at 51509.0000 :   -0.32 +/-  0.91 mm
+offset at 52548.3000 :    4.55 +/-  0.91 mm
+offset at 54191.2000 :   -1.27 +/-  0.98 mm
+offset at 54738.6000 :   -0.20 +/-  1.00 mm
+offset at 55827.1000 :  -10.40 +/-  0.93 mm
+offset at 57258.1000 :    1.77 +/-  0.95 mm
+--> ./mom_files/TOW2_2_PL.mom
+Total computing time: 536.00000 sec

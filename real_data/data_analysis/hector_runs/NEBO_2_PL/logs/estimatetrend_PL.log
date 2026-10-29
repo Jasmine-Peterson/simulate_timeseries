@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/NEBO_2_PL.mom
+Number of observations+gaps: 4443
+Percentage of gaps         : 6.347
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.469257e-08
+icount=42, z=4.288435e-20
+   44    0.22034 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.265e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-12646.040
+k         =6 + 1 + 1 = 8
+AIC       =25308.080
+BIC       =25358.749
+RMLE      =-12629.619
+BIC_c     =25387.837
+ln_det_I  =29.089
+ln_det_HH =61.931
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 9.67640 mm/yr^0.11017
+d         = 0.2203 +/- 0.0116
+kappa     = -0.4407 +/- 0.0231
+
+STD of the driving noise: 5.0512
+bias : 443.213 +/- 0.484 mm (at 2020/9/3, 0:0:0.000)
+trend: -1.062 +/- 0.095 mm/year
+cos  365.250 : 1.824985 +/- 0.270043 mm
+sin  365.250 : 0.312726 +/- 0.265992 mm
+amp  365.250 : 1.871088 +/- 0.266578 mm
+pha  365.250 : 9.780436 +/- 8.235648 degrees
+cos  182.625 : 1.157495 +/- 0.233002 mm
+sin  182.625 : -0.407056 +/- 0.229104 mm
+amp  182.625 : 1.248943 +/- 0.228914 mm
+pha  182.625 : -19.435223 +/- 10.799529 degrees
+--> ./mom_files/NEBO_2_PL.mom
+Total computing time: 3.00000 sec

@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/SYM1_1_PL.mom
+Number of observations+gaps: 4416
+Percentage of gaps         : 2.4
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.741271e-10
+icount=42, z=1.654361e-20
+   44    0.35619 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 6143
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-6143.023
+k         =6 + 1 + 1 = 8
+AIC       =12302.045
+BIC       =12352.995
+RMLE      =-6132.097
+BIC_c     =12393.025
+ln_det_I  =40.031
+ln_det_HH =61.881
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 2.87538 mm/yr^0.17810
+d         = 0.3562 +/- 0.0103
+kappa     = -0.7124 +/- 0.0206
+
+STD of the driving noise: 1.0053
+bias : 290.405 +/- 0.361 mm (at 2020/9/16, 12:0:0.000)
+trend: 55.087 +/- 0.048 mm/year
+cos  365.250 : -2.518629 +/- 0.091650 mm
+sin  365.250 : -0.205503 +/- 0.090807 mm
+amp  365.250 : 2.528646 +/- 0.091199 mm
+pha  365.250 : -171.417249 +/- 36.873222 degrees
+cos  182.625 : 0.699522 +/- 0.071276 mm
+sin  182.625 : 0.285487 +/- 0.071429 mm
+amp  182.625 : 0.758912 +/- 0.071192 mm
+pha  182.625 : 22.250301 +/- 5.387129 degrees
+--> ./mom_files/SYM1_1_PL.mom
+Total computing time: 2.00000 sec

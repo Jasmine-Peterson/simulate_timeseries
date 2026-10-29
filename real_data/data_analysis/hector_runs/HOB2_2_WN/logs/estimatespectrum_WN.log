@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/HOB2_2_WN.mom
+Number of observations+gaps: 11766
+Percentage of gaps         : 8.287
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 11766
+Number of data used   N : 11764
+Number of segments    K : 7
+Length of segments    L : 2941
+U : 0.9266
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.08872
+Total variance in signal (time domain): 25.11
+Total variance in signal (spectrum)   : 22.68
+freq0: 3.9354e-09
+freq1: 5.7851e-06
+--> estimatespectrum.out

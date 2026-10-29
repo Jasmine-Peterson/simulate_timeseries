@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/LAKS_2_PLWN.mom
+Number of observations+gaps: 2091
+Percentage of gaps         : 2.774
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 2091
+Number of data used   N : 2088
+Number of segments    K : 7
+Length of segments    L : 522
+U : 0.9272
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.2106
+Total variance in signal (time domain): 17.5
+Total variance in signal (spectrum)   : 17.31
+freq0: 2.2173e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

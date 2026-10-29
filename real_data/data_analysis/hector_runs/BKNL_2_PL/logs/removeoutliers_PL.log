@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/BKNL_2_PL.mom
+Number of observations+gaps: 5489
+Percentage of gaps         : 2.951
+after removal gaps, m=5327
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 3 bad points.
+after removal gaps, m=5324
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/BKNL_2_PL.mom

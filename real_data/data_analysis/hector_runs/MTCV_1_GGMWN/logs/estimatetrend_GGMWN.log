@@ -1,0 +1,72 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/MTCV_1_GGMWN.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.43
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=1.072023e+01
+icount=40, z=1.330099e-02
+icount=59, z=1.909495e-07
+icount=79, z=6.958511e-13
+icount=98, z=8.248531e-18
+  102    0.48721     0.49674 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 6097
+
+  Number of iterations = 102
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-6097.300
+k         =7 + 2 + 1 = 10
+AIC       =12214.600
+BIC       =12279.682
+RMLE      =-6082.871
+BIC_c     =12323.106
+ln_det_I  =41.424
+ln_det_HH =70.282
+
+Noise models
+------------
+GGM:
+fraction  = 0.52009
+sigma     = 2.47641 mm/yr^0.24837
+d         =   0.4967 +/- 0.0134
+kappa     =  -0.9935 +/- 0.0267
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.47991
+sigma     = 0.54941 mm
+No noise parameters to show
+
+STD of the driving noise: 0.79308
+bias : -173.138 +/- 0.706 mm (at 2018/7/17, 0:0:0.000)
+trend: 58.958 +/- 0.062 mm/year
+cos  365.250 : -2.060608 +/- 0.084535 mm
+sin  365.250 : 0.028581 +/- 0.085166 mm
+amp  365.250 : 2.062554 +/- 0.084815 mm
+pha  365.250 : 47.370347 +/- 171.627803 degrees
+cos  182.625 : 1.026242 +/- 0.061460 mm
+sin  182.625 : 0.510189 +/- 0.060812 mm
+amp  182.625 : 1.147697 +/- 0.061092 mm
+pha  182.625 : 26.465472 +/- 3.024639 degrees
+offset at 57996.6000 :    0.33 +/-  0.38 mm
+--> ./mom_files/MTCV_1_GGMWN.mom
+Total computing time: 28.00000 sec

@@ -1,0 +1,63 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/RAVN_2_GGM.mom
+Number of observations+gaps: 6036
+Percentage of gaps         : 3.496
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.233380e-09
+icount=42, z=1.834521e-19
+   44    0.31902 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.521e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-15209.587
+k         =7 + 1 + 1 = 9
+AIC       =30437.173
+BIC       =30497.203
+RMLE      =-15189.643
+BIC_c     =30529.762
+ln_det_I  =30.559
+ln_det_HH =70.447
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 8.43019 mm/yr^0.15951
+d         =   0.3190 +/- 0.0111
+kappa     =  -0.6380 +/- 0.0222
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 3.28916
+bias : 720.275 +/- 0.908 mm (at 2018/6/29, 12:0:0.000)
+trend: -0.548 +/- 0.113 mm/year
+cos  365.250 : 1.301653 +/- 0.220836 mm
+sin  365.250 : 2.384593 +/- 0.219117 mm
+amp  365.250 : 2.725643 +/- 0.219613 mm
+pha  365.250 : 61.448222 +/- 4.644714 degrees
+cos  182.625 : 0.503419 +/- 0.175839 mm
+sin  182.625 : -0.109670 +/- 0.176912 mm
+amp  182.625 : 0.546561 +/- 0.170134 mm
+pha  182.625 : -12.261000 +/- 21.277932 degrees
+offset at 57441.1000 :   -1.26 +/-  0.96 mm
+--> ./mom_files/RAVN_2_GGM.mom
+Total computing time: 6.00000 sec

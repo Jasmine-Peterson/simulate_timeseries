@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/NEBO_0_WN.mom
+Number of observations+gaps: 4443
+Percentage of gaps         : 6.28
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 4443
+Number of data used   N : 4440
+Number of segments    K : 7
+Length of segments    L : 1110
+U : 0.9276
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1444
+Total variance in signal (time domain): 2.484
+Total variance in signal (spectrum)   : 2.225
+freq0: 1.0427e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

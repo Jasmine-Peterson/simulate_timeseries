@@ -1,0 +1,72 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/LIAW_2_PLWN.mom
+Number of observations+gaps: 6568
+Percentage of gaps         : 5.71
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=3.740034e-01
+icount=42, z=1.053657e-05
+icount=59, z=8.519997e-10
+icount=78, z=2.385547e-14
+icount=98, z=9.267906e-17
+  102    0.00001     0.32059 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.719e+04
+
+  Number of iterations = 102
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-17186.952
+k         =7 + 2 + 1 = 10
+AIC       =34393.905
+BIC       =34461.217
+RMLE      =-17165.351
+BIC_c     =34491.211
+ln_det_I  =27.995
+ln_det_HH =71.198
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 9.98425 mm/yr^0.16029
+d         = 0.3206 +/- 0.0000
+kappa     = -0.6412 +/- 0.0000
+
+White:
+fraction  = 0.00000
+sigma     = 0.00004 mm
+No noise parameters to show
+
+STD of the driving noise: 3.87745
+bias : 251.077 +/- 1.042 mm (at 2017/10/6, 12:0:0.000)
+trend: -0.677 +/- 0.135 mm/year
+cos  365.250 : 0.692665 +/- 0.255067 mm
+sin  365.250 : 2.141017 +/- 0.252557 mm
+amp  365.250 : 2.264635 +/- 0.252993 mm
+pha  365.250 : 72.183529 +/- 6.502359 degrees
+cos  182.625 : -0.312585 +/- 0.202969 mm
+sin  182.625 : -0.618606 +/- 0.203671 mm
+amp  182.625 : 0.723684 +/- 0.198345 mm
+pha  182.625 : -116.717454 +/- 19.757391 degrees
+offset at 58923.2000 :   -1.85 +/-  1.40 mm
+--> ./mom_files/LIAW_2_PLWN.mom
+Total computing time: 10.00000 sec

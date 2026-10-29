@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/SCON_0_PLWN.mom
+Number of observations+gaps: 5451
+Percentage of gaps         : 2.77
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 5451
+Number of data used   N : 5448
+Number of segments    K : 7
+Length of segments    L : 1362
+U : 0.9271
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1304
+Total variance in signal (time domain): 2.84
+Total variance in signal (spectrum)   : 2.826
+freq0: 8.4979e-09
+freq1: 5.7870e-06
+--> estimatespectrum.out

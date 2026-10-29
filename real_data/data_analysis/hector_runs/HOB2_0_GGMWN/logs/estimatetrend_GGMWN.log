@@ -1,0 +1,79 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/HOB2_0_GGMWN.mom
+Number of observations+gaps: 11764
+Percentage of gaps         : 9.113
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.040058e+00
+icount=38, z=4.589656e+00
+icount=57, z=4.745373e-04
+icount=77, z=8.634024e-10
+icount=96, z=4.828823e-15
+icount=120, z=7.347614e-19
+  124    0.56321     0.40621 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.122e+04
+
+  Number of iterations = 124
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-21216.534
+k         =13 + 2 + 1 = 16
+AIC       =42465.067
+BIC       =42581.503
+RMLE      =-21187.472
+BIC_c     =42646.561
+ln_det_I  =51.058
+ln_det_HH =109.182
+
+Noise models
+------------
+GGM:
+fraction  = 0.40136
+sigma     = 3.57936 mm/yr^0.20310
+d         =   0.4062 +/- 0.0104
+kappa     =  -0.8124 +/- 0.0209
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.59864
+sigma     = 1.31871 mm
+No noise parameters to show
+
+STD of the driving noise: 1.70438
+bias : 499.924 +/- 0.805 mm (at 2010/8/19, 12:0:0.000)
+trend: 13.983 +/- 0.054 mm/year
+cos  365.250 : 1.819879 +/- 0.076509 mm
+sin  365.250 : -1.244119 +/- 0.076904 mm
+amp  365.250 : 2.205829 +/- 0.076684 mm
+pha  365.250 : -34.373233 +/- 1.966236 degrees
+cos  182.625 : -0.045081 +/- 0.059156 mm
+sin  182.625 : -0.097102 +/- 0.059184 mm
+amp  182.625 : 0.125118 +/- 0.052999 mm
+pha  182.625 : -101.331690 +/- 61.081983 degrees
+offset at 52361.4000 :    0.44 +/-  1.00 mm
+offset at 52366.4000 :   -0.69 +/-  1.00 mm
+offset at 53362.7000 :    4.31 +/-  0.51 mm
+offset at 53647.6000 :    0.03 +/-  0.52 mm
+offset at 54810.7000 :    1.22 +/-  0.50 mm
+offset at 57713.7000 :    0.80 +/-  0.48 mm
+offset at 59565.5000 :    3.67 +/-  0.51 mm
+--> ./mom_files/HOB2_0_GGMWN.mom
+Total computing time: 113.00000 sec

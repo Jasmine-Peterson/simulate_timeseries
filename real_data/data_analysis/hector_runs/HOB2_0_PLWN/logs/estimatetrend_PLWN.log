@@ -1,0 +1,78 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/HOB2_0_PLWN.mom
+Number of observations+gaps: 11764
+Percentage of gaps         : 9.113
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.019410e+00
+icount=38, z=4.760928e+00
+icount=57, z=2.457640e-04
+icount=76, z=1.330551e-10
+icount=95, z=4.096844e-15
+icount=114, z=3.703122e-20
+  118    0.55997     0.40367 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.122e+04
+
+  Number of iterations = 118
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-21216.834
+k         =13 + 2 + 1 = 16
+AIC       =42465.668
+BIC       =42582.104
+RMLE      =-21187.559
+BIC_c     =42646.736
+ln_det_I  =50.632
+ln_det_HH =109.182
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.40635
+sigma     = 3.57599 mm/yr^0.20183
+d         = 0.4037 +/- 0.0104
+kappa     = -0.8073 +/- 0.0207
+
+White:
+fraction  = 0.59365
+sigma     = 1.31368 mm
+No noise parameters to show
+
+STD of the driving noise: 1.70500
+bias : 499.921 +/- 0.897 mm (at 2010/8/19, 12:0:0.000)
+trend: 13.983 +/- 0.053 mm/year
+cos  365.250 : 1.819743 +/- 0.076224 mm
+sin  365.250 : -1.244218 +/- 0.076618 mm
+amp  365.250 : 2.205762 +/- 0.076398 mm
+pha  365.250 : -34.377304 +/- 1.958944 degrees
+cos  182.625 : -0.045085 +/- 0.059030 mm
+sin  182.625 : -0.097125 +/- 0.059058 mm
+amp  182.625 : 0.125054 +/- 0.052913 mm
+pha  182.625 : -101.362431 +/- 61.023697 degrees
+offset at 52361.4000 :    0.43 +/-  1.00 mm
+offset at 52366.4000 :   -0.69 +/-  1.00 mm
+offset at 53362.7000 :    4.30 +/-  0.51 mm
+offset at 53647.6000 :    0.03 +/-  0.51 mm
+offset at 54810.7000 :    1.23 +/-  0.50 mm
+offset at 57713.7000 :    0.79 +/-  0.47 mm
+offset at 59565.5000 :    3.67 +/-  0.50 mm
+--> ./mom_files/HOB2_0_PLWN.mom
+Total computing time: 100.00000 sec

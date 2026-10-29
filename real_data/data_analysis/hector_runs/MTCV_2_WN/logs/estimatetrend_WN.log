@@ -1,0 +1,53 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/MTCV_2_WN.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.5
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 3.77613 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-13603.551
+k         =7 + 0 + 1 = 8
+AIC       =27223.101
+BIC       =27275.160
+RMLE      =-13593.612
+BIC_c     =27327.566
+ln_det_I  =50.406
+ln_det_HH =70.282
+
+STD of the driving noise: 3.776
+bias : 901.167 +/- 0.128 mm (at 2018/7/17, 0:0:0.000)
+trend: -0.258 +/- 0.021 mm/year
+cos  365.250 : 4.181298 +/- 0.075714 mm
+sin  365.250 : 1.195127 +/- 0.077103 mm
+amp  365.250 : 4.349417 +/- 0.076402 mm
+pha  365.250 : 15.957909 +/- 1.003842 degrees
+cos  182.625 : 0.305437 +/- 0.076427 mm
+sin  182.625 : 0.197014 +/- 0.075788 mm
+amp  182.625 : 0.371527 +/- 0.075226 mm
+pha  182.625 : 32.998769 +/- 12.177858 degrees
+offset at 57996.6000 :    1.08 +/-  0.21 mm
+--> ./mom_files/MTCV_2_WN.mom
+Total computing time: 1.00000 sec

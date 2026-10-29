@@ -1,0 +1,63 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/SCON_1_GGM.mom
+Number of observations+gaps: 5451
+Percentage of gaps         : 2.513
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=4.193625e-09
+icount=42, z=2.626464e-20
+   44    0.30467 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 7948
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-7947.993
+k         =7 + 1 + 1 = 9
+AIC       =15913.987
+BIC       =15973.190
+RMLE      =-7936.463
+BIC_c     =16021.704
+ln_det_I  =46.514
+ln_det_HH =69.575
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 2.64951 mm/yr^0.15233
+d         =   0.3047 +/- 0.0097
+kappa     =  -0.6093 +/- 0.0194
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 1.07844
+bias : -159.169 +/- 0.316 mm (at 2019/4/18, 0:0:0.000)
+trend: 54.651 +/- 0.032 mm/year
+cos  365.250 : -2.453393 +/- 0.071744 mm
+sin  365.250 : -0.146780 +/- 0.071204 mm
+amp  365.250 : 2.458819 +/- 0.071459 mm
+pha  365.250 : -169.884543 +/- 48.115482 degrees
+cos  182.625 : 0.878750 +/- 0.057805 mm
+sin  182.625 : 0.427570 +/- 0.057855 mm
+amp  182.625 : 0.978962 +/- 0.057779 mm
+pha  182.625 : 25.979038 +/- 3.367337 degrees
+offset at 56574.6000 :    1.65 +/-  0.30 mm
+--> ./mom_files/SCON_1_GGM.mom
+Total computing time: 5.00000 sec

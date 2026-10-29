@@ -1,0 +1,21 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/TOW2_0_GGM.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 5.887
+after removal gaps, m=10774
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 150 bad points.
+after removal gaps, m=10624
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 12 bad points.
+after removal gaps, m=10612
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/TOW2_0_GGM.mom

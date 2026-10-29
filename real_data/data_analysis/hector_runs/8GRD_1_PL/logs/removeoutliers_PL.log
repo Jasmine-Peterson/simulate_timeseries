@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/8GRD_1_PL.mom
+Number of observations+gaps: 1838
+Percentage of gaps         : 8.542
+after removal gaps, m=1681
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 1 bad points.
+after removal gaps, m=1680
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/8GRD_1_PL.mom

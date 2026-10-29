@@ -1,0 +1,25 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/HOB2_2_GGMWN.mom
+Number of observations+gaps: 11766
+Percentage of gaps         : 6.935
+after removal gaps, m=10950
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 103 bad points.
+after removal gaps, m=10847
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 53 bad points.
+after removal gaps, m=10794
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 3 bad points.
+after removal gaps, m=10791
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/HOB2_2_GGMWN.mom

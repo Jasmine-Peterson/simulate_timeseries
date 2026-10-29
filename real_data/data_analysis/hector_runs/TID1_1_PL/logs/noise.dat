@@ -1,0 +1,8 @@
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 3.44336 mm/yr^0.15587
+d         = 0.3117 +/- 0.0069
+kappa     = -0.6235 +/- 0.0138
+

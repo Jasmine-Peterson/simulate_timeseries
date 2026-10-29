@@ -1,0 +1,76 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/JAB2_1_PLWN.mom
+Number of observations+gaps: 6610
+Percentage of gaps         : 7.262
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=1.002733e+02
+icount=40, z=5.059624e-01
+icount=58, z=1.564615e-04
+icount=77, z=2.433775e-10
+icount=96, z=2.877747e-15
+icount=116, z=8.543121e-21
+  120    0.61797     0.49700 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.061e+04
+
+  Number of iterations = 120
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-10610.324
+k         =11 + 2 + 1 = 14
+AIC       =21248.648
+BIC       =21342.741
+RMLE      =-10583.375
+BIC_c     =21391.418
+ln_det_I  =38.677
+ln_det_HH =92.576
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.31891
+sigma     = 3.19563 mm/yr^0.24850
+d         = 0.4970 +/- 0.0039
+kappa     = -0.9940 +/- 0.0078
+
+White:
+fraction  = 0.68109
+sigma     = 1.07775 mm
+No noise parameters to show
+
+STD of the driving noise: 1.30591
+bias : 77.046 +/- 5.346 mm (at 2017/9/15, 12:0:0.000)
+trend: 58.866 +/- 0.093 mm/year
+cos  365.250 : -1.537051 +/- 0.101316 mm
+sin  365.250 : 0.426827 +/- 0.100985 mm
+amp  365.250 : 1.598424 +/- 0.101048 mm
+pha  365.250 : 164.491150 +/- 3.574472 degrees
+cos  182.625 : 1.349374 +/- 0.072483 mm
+sin  182.625 : 0.536169 +/- 0.072828 mm
+amp  182.625 : 1.453813 +/- 0.072610 mm
+pha  182.625 : 21.694401 +/- 2.847855 degrees
+offset at 54798.7000 :   -9.33 +/-  0.83 mm
+offset at 54993.6000 :    1.29 +/-  0.67 mm
+offset at 55631.2000 :   -1.85 +/-  0.50 mm
+offset at 57468.2000 :    8.22 +/-  0.64 mm
+offset at 59953.2000 :   -0.55 +/-  0.51 mm
+--> ./mom_files/JAB2_1_PLWN.mom
+Total computing time: 19.00000 sec

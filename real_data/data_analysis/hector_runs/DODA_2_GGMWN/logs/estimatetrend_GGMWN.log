@@ -1,0 +1,75 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/DODA_2_GGMWN.mom
+Number of observations+gaps: 6189
+Percentage of gaps         : 13.46
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=19, z=1.699450e+02
+icount=38, z=9.433058e-02
+icount=58, z=1.670028e-07
+icount=77, z=2.130790e-12
+icount=97, z=1.759645e-19
+  101    0.71683     0.58655 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.542e+04
+
+  Number of iterations = 101
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-15422.710
+k         =10 + 2 + 1 = 13
+AIC       =30871.421
+BIC       =30957.038
+RMLE      =-15387.670
+BIC_c     =30979.535
+ln_det_I  =14.497
+ln_det_HH =84.577
+
+Noise models
+------------
+GGM:
+fraction  = 0.18514
+sigma     = 9.91663 mm/yr^0.29327
+d         =   0.5865 +/- 0.0152
+kappa     =  -1.1731 +/- 0.0304
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.81486
+sigma     = 3.68650 mm
+No noise parameters to show
+
+STD of the driving noise: 4.08388
+bias : 517.859 +/- 5.356 mm (at 2018/4/13, 0:0:0.000)
+trend: -0.232 +/- 0.386 mm/year
+cos  365.250 : 0.748331 +/- 0.365426 mm
+sin  365.250 : -3.568601 +/- 0.364515 mm
+amp  365.250 : 3.664531 +/- 0.364046 mm
+pha  365.250 : -78.255832 +/- 5.711686 degrees
+cos  182.625 : 0.894707 +/- 0.249605 mm
+sin  182.625 : -1.501586 +/- 0.249820 mm
+amp  182.625 : 1.765861 +/- 0.248407 mm
+pha  182.625 : -59.331061 +/- 8.172095 degrees
+offset at 57975.6000 :   -0.38 +/-  1.77 mm
+offset at 59886.3000 :    3.52 +/-  2.52 mm
+offset at 59953.2000 :   -4.16 +/-  2.45 mm
+offset at 61266.4000 :   -0.70 +/-  2.06 mm
+--> ./mom_files/DODA_2_GGMWN.mom
+Total computing time: 25.00000 sec

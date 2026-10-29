@@ -1,0 +1,19 @@
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 4.50198 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-18104.968
+k         =7 + 0 + 1 = 8
+AIC       =36225.935
+BIC       =36279.785
+RMLE      =-18094.208
+BIC_c     =36331.464
+ln_det_I  =49.680
+ln_det_HH =71.198
+

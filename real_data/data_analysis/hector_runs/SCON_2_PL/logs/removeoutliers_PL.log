@@ -1,0 +1,21 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/SCON_2_PL.mom
+Number of observations+gaps: 5451
+Percentage of gaps         : 2.422
+after removal gaps, m=5319
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 8 bad points.
+after removal gaps, m=5311
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 1 bad points.
+after removal gaps, m=5310
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/SCON_2_PL.mom

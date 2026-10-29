@@ -1,0 +1,64 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/LAKS_2_GGM.mom
+Number of observations+gaps: 2091
+Percentage of gaps         : 2.774
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=3.364651e-10
+icount=42, z=5.375020e-21
+   44    0.22317 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 5678
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-5678.267
+k         =8 + 1 + 1 = 10
+AIC       =11376.534
+BIC       =11432.707
+RMLE      =-5658.800
+BIC_c     =11463.467
+ln_det_I  =26.761
+ln_det_HH =65.693
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 7.62703 mm/yr^0.11158
+d         =   0.2232 +/- 0.0174
+kappa     =  -0.4463 +/- 0.0348
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 3.94833
+bias : 386.360 +/- 0.843 mm (at 2023/11/23, 0:0:0.000)
+trend: -2.037 +/- 0.408 mm/year
+cos  365.250 : 3.387649 +/- 0.307320 mm
+sin  365.250 : 2.280982 +/- 0.311985 mm
+amp  365.250 : 4.095755 +/- 0.309205 mm
+pha  365.250 : 33.999853 +/- 4.335863 degrees
+cos  182.625 : -0.466429 +/- 0.260301 mm
+sin  182.625 : 0.165787 +/- 0.264016 mm
+amp  182.625 : 0.571262 +/- 0.236970 mm
+pha  182.625 : 67.183222 +/- 134.992618 degrees
+offset at 60143.1000 :    2.54 +/-  1.01 mm
+offset at 60656.7000 :    6.82 +/-  0.98 mm
+--> ./mom_files/LAKS_2_GGM.mom
+Total computing time: 4.00000 sec

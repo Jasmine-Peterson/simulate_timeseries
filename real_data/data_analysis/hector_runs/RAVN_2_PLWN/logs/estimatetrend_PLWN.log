@@ -1,0 +1,72 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/RAVN_2_PLWN.mom
+Number of observations+gaps: 6036
+Percentage of gaps         : 3.496
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=5.155401e-01
+icount=42, z=2.776486e-05
+icount=59, z=8.435378e-09
+icount=78, z=5.530042e-13
+icount=98, z=4.038588e-16
+  102    0.00000     0.31889 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.521e+04
+
+  Number of iterations = 102
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-15209.675
+k         =7 + 2 + 1 = 10
+AIC       =30439.350
+BIC       =30506.050
+RMLE      =-15189.648
+BIC_c     =30538.441
+ln_det_I  =30.392
+ln_det_HH =70.447
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 8.42698 mm/yr^0.15944
+d         = 0.3189 +/- 0.0000
+kappa     = -0.6378 +/- 0.0000
+
+White:
+fraction  = 0.00000
+sigma     = 0.00001 mm
+No noise parameters to show
+
+STD of the driving noise: 3.28917
+bias : 720.275 +/- 0.957 mm (at 2018/6/29, 12:0:0.000)
+trend: -0.548 +/- 0.113 mm/year
+cos  365.250 : 1.301659 +/- 0.220720 mm
+sin  365.250 : 2.384593 +/- 0.219003 mm
+amp  365.250 : 2.725638 +/- 0.219498 mm
+pha  365.250 : 61.448078 +/- 4.642258 degrees
+cos  182.625 : 0.503411 +/- 0.175762 mm
+sin  182.625 : -0.109684 +/- 0.176836 mm
+amp  182.625 : 0.546528 +/- 0.170067 mm
+pha  182.625 : -12.262876 +/- 21.266771 degrees
+offset at 57441.1000 :   -1.26 +/-  0.96 mm
+--> ./mom_files/RAVN_2_PLWN.mom
+Total computing time: 7.00000 sec

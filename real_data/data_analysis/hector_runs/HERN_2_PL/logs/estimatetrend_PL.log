@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/HERN_2_PL.mom
+Number of observations+gaps: 3193
+Percentage of gaps         : 5.919
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.326488e-09
+icount=42, z=1.588849e-20
+   44    0.28057 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 8307
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-8307.466
+k         =6 + 1 + 1 = 8
+AIC       =16630.932
+BIC       =16678.994
+RMLE      =-8291.037
+BIC_c     =16705.419
+ln_det_I  =26.426
+ln_det_HH =59.284
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 8.78688 mm/yr^0.14029
+d         = 0.2806 +/- 0.0138
+kappa     = -0.5611 +/- 0.0275
+
+STD of the driving noise: 3.8401
+bias : 613.551 +/- 0.690 mm (at 2018/4/30, 0:0:0.000)
+trend: -1.057 +/- 0.164 mm/year
+cos  365.250 : 3.450558 +/- 0.304431 mm
+sin  365.250 : 1.683679 +/- 0.305635 mm
+amp  365.250 : 3.851553 +/- 0.304548 mm
+pha  365.250 : 26.054260 +/- 4.531098 degrees
+cos  182.625 : 0.111113 +/- 0.253998 mm
+sin  182.625 : -0.143531 +/- 0.250458 mm
+amp  182.625 : 0.355779 +/- 0.183319 mm
+pha  182.625 : -33.190720 +/- 79.851653 degrees
+--> ./mom_files/HERN_2_PL.mom
+Total computing time: 2.00000 sec

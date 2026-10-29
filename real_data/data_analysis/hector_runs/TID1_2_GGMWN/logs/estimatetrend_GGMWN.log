@@ -1,0 +1,76 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TID1_2_GGMWN.mom
+Number of observations+gaps: 11045
+Percentage of gaps         : 6.483
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=4.496890e+00
+icount=40, z=1.489022e-03
+icount=58, z=1.089222e-08
+icount=78, z=2.235083e-15
+icount=97, z=6.747014e-19
+  101    0.44229     0.36607 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 3.06e+04
+
+  Number of iterations = 101
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-30603.564
+k         =11 + 2 + 1 = 14
+AIC       =61235.128
+BIC       =61336.526
+RMLE      =-30567.046
+BIC_c     =61374.422
+ln_det_I  =27.896
+ln_det_HH =100.931
+
+Noise models
+------------
+GGM:
+fraction  = 0.59015
+sigma     = 10.34787 mm/yr^0.18303
+d         =   0.3661 +/- 0.0091
+kappa     =  -0.7321 +/- 0.0181
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.40985
+sigma     = 2.92850 mm
+No noise parameters to show
+
+STD of the driving noise: 4.57438
+bias : 321.603 +/- 2.219 mm (at 2011/8/14, 0:0:0.000)
+trend: -1.002 +/- 0.141 mm/year
+cos  365.250 : 2.954242 +/- 0.217891 mm
+sin  365.250 : 2.577984 +/- 0.215501 mm
+amp  365.250 : 3.926904 +/- 0.216530 mm
+pha  365.250 : 41.152546 +/- 3.149558 degrees
+cos  182.625 : 0.015695 +/- 0.169949 mm
+sin  182.625 : -0.111836 +/- 0.170278 mm
+amp  182.625 : 0.236072 +/- 0.122068 mm
+pha  182.625 : -43.201405 +/- 89.863180 degrees
+offset at 51632.2000 :    7.93 +/-  1.42 mm
+offset at 53541.6000 :    1.72 +/-  1.33 mm
+offset at 54950.7000 :   -2.12 +/-  1.25 mm
+offset at 57471.2000 :    0.61 +/-  1.33 mm
+offset at 57877.7000 :    1.97 +/-  1.33 mm
+--> ./mom_files/TID1_2_GGMWN.mom
+Total computing time: 54.00000 sec

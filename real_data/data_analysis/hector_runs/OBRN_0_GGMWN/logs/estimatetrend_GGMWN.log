@@ -1,0 +1,71 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/OBRN_0_GGMWN.mom
+Number of observations+gaps: 5451
+Percentage of gaps         : 2.403
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=19, z=3.801571e+01
+icount=38, z=5.788246e-04
+icount=57, z=9.681094e-10
+icount=77, z=3.999746e-14
+icount=97, z=1.390836e-18
+  101    0.52438     0.47792 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 7707
+
+  Number of iterations = 101
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-7706.754
+k         =6 + 2 + 1 = 9
+AIC       =15431.507
+BIC       =15490.720
+RMLE      =-7694.304
+BIC_c     =15529.388
+ln_det_I  =38.668
+ln_det_HH =63.568
+
+Noise models
+------------
+GGM:
+fraction  = 0.46174
+sigma     = 2.75153 mm/yr^0.23896
+d         =   0.4779 +/- 0.0129
+kappa     =  -0.9558 +/- 0.0259
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.53826
+sigma     = 0.72529 mm
+No noise parameters to show
+
+STD of the driving noise: 0.98859
+bias : -727.687 +/- 0.665 mm (at 2019/4/18, 0:0:0.000)
+trend: 18.924 +/- 0.061 mm/year
+cos  365.250 : 1.474445 +/- 0.091252 mm
+sin  365.250 : -1.113651 +/- 0.090514 mm
+amp  365.250 : 1.849993 +/- 0.090828 mm
+pha  365.250 : -37.089891 +/- 2.776665 degrees
+cos  182.625 : -0.120339 +/- 0.065948 mm
+sin  182.625 : -0.204304 +/- 0.066023 mm
+amp  182.625 : 0.246500 +/- 0.064557 mm
+pha  182.625 : -120.437718 +/- 18.650996 degrees
+--> ./mom_files/OBRN_0_GGMWN.mom
+Total computing time: 13.00000 sec

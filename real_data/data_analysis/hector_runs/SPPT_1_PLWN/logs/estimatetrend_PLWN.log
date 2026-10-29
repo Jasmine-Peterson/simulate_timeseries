@@ -1,0 +1,72 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/SPPT_1_PLWN.mom
+Number of observations+gaps: 3522
+Percentage of gaps         : 3.436
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=4.517777e-01
+icount=39, z=1.158722e+00
+icount=59, z=5.802538e-02
+icount=77, z=4.729327e-08
+icount=96, z=8.105417e-13
+icount=115, z=1.177189e-17
+  119    0.59628     0.43998 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 5516
+
+  Number of iterations = 119
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-5516.353
+k         =7 + 2 + 1 = 10
+AIC       =11052.707
+BIC       =11114.025
+RMLE      =-5502.899
+BIC_c     =11154.695
+ln_det_I  =38.670
+ln_det_HH =65.579
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.35106
+sigma     = 2.56412 mm/yr^0.21999
+d         = 0.4400 +/- 0.0172
+kappa     = -0.8800 +/- 0.0345
+
+White:
+fraction  = 0.64894
+sigma     = 0.95194 mm
+No noise parameters to show
+
+STD of the driving noise: 1.18170
+bias : -488.949 +/- 0.775 mm (at 2020/12/18, 12:0:0.000)
+trend: 54.477 +/- 0.094 mm/year
+cos  365.250 : -1.260581 +/- 0.103803 mm
+sin  365.250 : -0.443738 +/- 0.102452 mm
+amp  365.250 : 1.340386 +/- 0.102973 mm
+pha  365.250 : -160.633430 +/- 4.373038 degrees
+cos  182.625 : 0.490957 +/- 0.077716 mm
+sin  182.625 : 0.313645 +/- 0.077206 mm
+amp  182.625 : 0.587763 +/- 0.077111 mm
+pha  182.625 : 32.670660 +/- 7.617622 degrees
+offset at 58716.1000 :   -0.17 +/-  0.41 mm
+--> ./mom_files/SPPT_1_PLWN.mom
+Total computing time: 6.00000 sec

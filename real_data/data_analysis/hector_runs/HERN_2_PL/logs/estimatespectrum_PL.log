@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/HERN_2_PL.mom
+Number of observations+gaps: 3193
+Percentage of gaps         : 5.919
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 3193
+Number of data used   N : 3192
+Number of segments    K : 7
+Length of segments    L : 798
+U : 0.9286
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1703
+Total variance in signal (time domain): 18.58
+Total variance in signal (spectrum)   : 17.3
+freq0: 1.4504e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

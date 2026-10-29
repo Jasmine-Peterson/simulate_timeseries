@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/LIAW_0_PL.mom
+Number of observations+gaps: 6568
+Percentage of gaps         : 5.77
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 6568
+Number of data used   N : 6568
+Number of segments    K : 7
+Length of segments    L : 1642
+U : 0.9271
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1187
+Total variance in signal (time domain): 2.077
+Total variance in signal (spectrum)   : 1.94
+freq0: 7.0488e-09
+freq1: 5.7870e-06
+--> estimatespectrum.out

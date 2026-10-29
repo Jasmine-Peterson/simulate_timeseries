@@ -1,0 +1,13 @@
+
+************************************
+    simulatenoise, version 2.1
+************************************
+0) GGM
+1) White
+Enter sigma of driving white noise: Enter fraction for model GGM: Enter fraction for model White: 
+GGM:
+Enter parameter value of d: 
+White:
+Setup completed...
+simulation run:0
+noise created

@@ -1,0 +1,76 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/JAB2_1_GGMWN.mom
+Number of observations+gaps: 6610
+Percentage of gaps         : 7.262
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=1.026083e+02
+icount=39, z=1.057956e+00
+icount=58, z=3.757887e-06
+icount=78, z=5.731845e-12
+icount=97, z=1.371000e-16
+  101    0.77177     0.69112 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.059e+04
+
+  Number of iterations = 101
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-10594.192
+k         =11 + 2 + 1 = 14
+AIC       =21216.385
+BIC       =21310.478
+RMLE      =-10564.205
+BIC_c     =21353.079
+ln_det_I  =32.601
+ln_det_HH =92.576
+
+Noise models
+------------
+GGM:
+fraction  = 0.12311
+sigma     = 3.45076 mm/yr^0.34556
+d         =   0.6911 +/- 0.0146
+kappa     =  -1.3822 +/- 0.0293
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.87689
+sigma     = 1.19872 mm
+No noise parameters to show
+
+STD of the driving noise: 1.28010
+bias : 77.368 +/- 4.194 mm (at 2017/9/15, 12:0:0.000)
+trend: 58.912 +/- 0.193 mm/year
+cos  365.250 : -1.538514 +/- 0.134509 mm
+sin  365.250 : 0.419698 +/- 0.133882 mm
+amp  365.250 : 1.600389 +/- 0.133956 mm
+pha  365.250 : 164.431573 +/- 11.325746 degrees
+cos  182.625 : 1.347418 +/- 0.084547 mm
+sin  182.625 : 0.535045 +/- 0.084753 mm
+amp  182.625 : 1.452235 +/- 0.084577 mm
+pha  182.625 : 21.686239 +/- 3.321747 degrees
+offset at 54798.7000 :   -9.20 +/-  1.08 mm
+offset at 54993.6000 :    0.93 +/-  0.88 mm
+offset at 55631.2000 :   -1.68 +/-  0.64 mm
+offset at 57468.2000 :    7.77 +/-  0.96 mm
+offset at 59953.2000 :   -0.80 +/-  0.64 mm
+--> ./mom_files/JAB2_1_GGMWN.mom
+Total computing time: 22.00000 sec

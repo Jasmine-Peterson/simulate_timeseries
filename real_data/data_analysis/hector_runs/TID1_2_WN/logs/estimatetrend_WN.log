@@ -1,0 +1,57 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TID1_2_WN.mom
+Number of observations+gaps: 11045
+Percentage of gaps         : 6.483
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 5.38962 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-32055.152
+k         =11 + 0 + 1 = 12
+AIC       =64134.304
+BIC       =64221.216
+RMLE      =-32036.237
+BIC_c     =64294.317
+ln_det_I  =63.101
+ln_det_HH =100.931
+
+STD of the driving noise: 5.390
+bias : 320.255 +/- 0.398 mm (at 2011/8/14, 0:0:0.000)
+trend: -1.048 +/- 0.027 mm/year
+cos  365.250 : 2.971857 +/- 0.075604 mm
+sin  365.250 : 2.589826 +/- 0.074727 mm
+amp  365.250 : 3.942687 +/- 0.075159 mm
+pha  365.250 : 41.084732 +/- 1.085362 degrees
+cos  182.625 : 0.012741 +/- 0.075254 mm
+sin  182.625 : -0.108869 +/- 0.074971 mm
+amp  182.625 : 0.138601 +/- 0.063941 mm
+pha  182.625 : -73.287651 +/- 57.556080 degrees
+offset at 51632.2000 :    9.53 +/-  0.24 mm
+offset at 53541.6000 :    2.16 +/-  0.23 mm
+offset at 54950.7000 :   -2.86 +/-  0.23 mm
+offset at 57471.2000 :    0.45 +/-  0.31 mm
+offset at 57877.7000 :    2.66 +/-  0.32 mm
+--> ./mom_files/TID1_2_WN.mom
+Total computing time: 2.00000 sec

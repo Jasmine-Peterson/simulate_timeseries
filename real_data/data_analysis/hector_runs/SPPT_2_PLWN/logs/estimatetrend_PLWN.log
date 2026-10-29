@@ -1,0 +1,73 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/SPPT_2_PLWN.mom
+Number of observations+gaps: 3522
+Percentage of gaps         : 3.464
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.862784e-02
+icount=39, z=1.071545e-03
+icount=58, z=1.149061e-07
+icount=78, z=2.340580e-11
+icount=95, z=4.064356e-13
+icount=115, z=5.507613e-16
+  119    0.00004     0.25358 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 9960
+
+  Number of iterations = 119
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-9960.031
+k         =7 + 2 + 1 = 10
+AIC       =19940.062
+BIC       =20001.377
+RMLE      =-9940.597
+BIC_c     =20030.087
+ln_det_I  =26.710
+ln_det_HH =65.579
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 9.56105 mm/yr^0.12679
+d         = 0.2536 +/- 0.0000
+kappa     = -0.5072 +/- 0.0000
+
+White:
+fraction  = 0.00000
+sigma     = 0.00029 mm
+No noise parameters to show
+
+STD of the driving noise: 4.52472
+bias : 127.384 +/- 0.914 mm (at 2020/12/18, 12:0:0.000)
+trend: -0.046 +/- 0.206 mm/year
+cos  365.250 : 4.788048 +/- 0.307232 mm
+sin  365.250 : 1.645268 +/- 0.302521 mm
+amp  365.250 : 5.072024 +/- 0.304599 mm
+pha  365.250 : 18.993351 +/- 3.401301 degrees
+cos  182.625 : 0.316121 +/- 0.255801 mm
+sin  182.625 : 0.139318 +/- 0.254793 mm
+amp  182.625 : 0.451909 +/- 0.213246 mm
+pha  182.625 : 21.984786 +/- 52.347520 degrees
+offset at 58716.1000 :   -0.97 +/-  1.09 mm
+--> ./mom_files/SPPT_2_PLWN.mom
+Total computing time: 5.00000 sec

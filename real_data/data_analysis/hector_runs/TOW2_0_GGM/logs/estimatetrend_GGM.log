@@ -1,0 +1,68 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TOW2_0_GGM.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 7.303
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.689768e-07
+icount=42, z=1.901165e-18
+   44    0.30155 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.051e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-20513.558
+k         =12 + 1 + 1 = 14
+AIC       =41055.116
+BIC       =41156.892
+RMLE      =-20487.064
+BIC_c     =41223.760
+ln_det_I  =54.867
+ln_det_HH =107.856
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 4.06189 mm/yr^0.15077
+d         =   0.3015 +/- 0.0073
+kappa     =  -0.6031 +/- 0.0145
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 1.66861
+bias : 43.017 +/- 0.677 mm (at 2011/1/24, 12:0:0.000)
+trend: 28.903 +/- 0.045 mm/year
+cos  365.250 : 1.788805 +/- 0.076457 mm
+sin  365.250 : -1.339795 +/- 0.076054 mm
+amp  365.250 : 2.236223 +/- 0.076233 mm
+pha  365.250 : -36.850215 +/- 1.925044 degrees
+cos  182.625 : -0.087481 +/- 0.061932 mm
+sin  182.625 : -0.090091 +/- 0.061761 mm
+amp  182.625 : 0.142134 +/- 0.056722 mm
+pha  182.625 : -110.337431 +/- 77.365197 degrees
+offset at 51509.0000 :   -1.53 +/-  0.41 mm
+offset at 52548.3000 :   -1.05 +/-  0.41 mm
+offset at 54191.2000 :    1.31 +/-  0.43 mm
+offset at 54738.6000 :    0.71 +/-  0.44 mm
+offset at 55827.1000 :    0.98 +/-  0.42 mm
+offset at 57258.1000 :    1.98 +/-  0.42 mm
+--> ./mom_files/TOW2_0_GGM.mom
+Total computing time: 726.00000 sec

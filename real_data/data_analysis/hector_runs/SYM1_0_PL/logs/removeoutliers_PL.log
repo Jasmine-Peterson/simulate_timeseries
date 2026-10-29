@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/SYM1_0_PL.mom
+Number of observations+gaps: 4416
+Percentage of gaps         : 2.287
+after removal gaps, m=4315
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 17 bad points.
+after removal gaps, m=4298
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/SYM1_0_PL.mom

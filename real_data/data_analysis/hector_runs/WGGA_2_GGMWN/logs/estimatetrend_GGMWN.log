@@ -1,0 +1,73 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/WGGA_2_GGMWN.mom
+Number of observations+gaps: 5802
+Percentage of gaps         : 2.913
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=20, z=2.174454e-01
+icount=39, z=3.232201e-05
+icount=56, z=1.955008e-08
+icount=76, z=8.163598e-12
+icount=94, z=4.792324e-12
+icount=112, z=7.694049e-16
+  116    0.00004     0.34322 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.497e+04
+
+  Number of iterations = 116
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-14972.183
+k         =6 + 2 + 1 = 9
+AIC       =29962.367
+BIC       =30022.095
+RMLE      =-14954.218
+BIC_c     =30050.230
+ln_det_I  =28.136
+ln_det_HH =64.067
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 9.48906 mm/yr^0.17161
+d         =   0.3432 +/- 0.0000
+kappa     =  -0.6864 +/- 0.0000
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.00000
+sigma     = 0.00023 mm
+No noise parameters to show
+
+STD of the driving noise: 3.44713
+bias : 899.535 +/- 0.919 mm (at 2018/10/24, 12:0:0.000)
+trend: -1.084 +/- 0.111 mm/year
+cos  365.250 : 2.894791 +/- 0.259209 mm
+sin  365.250 : 1.994521 +/- 0.258178 mm
+amp  365.250 : 3.524916 +/- 0.258341 mm
+pha  365.250 : 34.618447 +/- 4.193816 degrees
+cos  182.625 : -0.309830 +/- 0.203854 mm
+sin  182.625 : -0.145041 +/- 0.204260 mm
+amp  182.625 : 0.409923 +/- 0.179647 mm
+pha  182.625 : -71.036084 +/- 127.369940 degrees
+--> ./mom_files/WGGA_2_GGMWN.mom
+Total computing time: 23.00000 sec

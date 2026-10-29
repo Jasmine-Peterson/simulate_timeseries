@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/BKNL_0_GGM.mom
+Number of observations+gaps: 5489
+Percentage of gaps         : 2.951
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=5.488760e-08
+icount=42, z=5.095515e-20
+   44    0.39009 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 6633
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-6633.196
+k         =6 + 1 + 1 = 8
+AIC       =13282.392
+BIC       =13335.036
+RMLE      =-6622.270
+BIC_c     =13376.808
+ln_det_I  =41.772
+ln_det_HH =63.623
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 2.65208 mm/yr^0.19505
+d         =   0.3901 +/- 0.0091
+kappa     =  -0.7802 +/- 0.0182
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 0.83901
+bias : -198.065 +/- 0.353 mm (at 2019/3/30, 0:0:0.000)
+trend: 24.201 +/- 0.040 mm/year
+cos  365.250 : 1.677860 +/- 0.078672 mm
+sin  365.250 : -0.977688 +/- 0.077901 mm
+amp  365.250 : 1.943508 +/- 0.078254 mm
+pha  365.250 : -30.246152 +/- 2.270947 degrees
+cos  182.625 : -0.076567 +/- 0.059598 mm
+sin  182.625 : -0.137933 +/- 0.059978 mm
+amp  182.625 : 0.169645 +/- 0.057078 mm
+pha  182.625 : -116.152103 +/- 35.103536 degrees
+--> ./mom_files/BKNL_0_GGM.mom
+Total computing time: 7.00000 sec

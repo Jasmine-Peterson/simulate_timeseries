@@ -1,0 +1,53 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/SPPT_1_WN.mom
+Number of observations+gaps: 3522
+Percentage of gaps         : 3.436
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.38741 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-5939.439
+k         =7 + 0 + 1 = 8
+AIC       =11894.877
+BIC       =11943.932
+RMLE      =-5937.027
+BIC_c     =12006.688
+ln_det_I  =60.756
+ln_det_HH =65.579
+
+STD of the driving noise: 1.387
+bias : -489.032 +/- 0.062 mm (at 2020/12/18, 12:0:0.000)
+trend: 54.471 +/- 0.015 mm/year
+cos  365.250 : -1.220745 +/- 0.034013 mm
+sin  365.250 : -0.445478 +/- 0.033575 mm
+amp  365.250 : 1.299927 +/- 0.033788 mm
+pha  365.250 : -159.962391 +/- 1.469213 degrees
+cos  182.625 : 0.501206 +/- 0.033739 mm
+sin  182.625 : 0.287394 +/- 0.033663 mm
+amp  182.625 : 0.578741 +/- 0.033672 mm
+pha  182.625 : 29.866313 +/- 3.318729 degrees
+offset at 58716.1000 :    0.20 +/-  0.09 mm
+--> ./mom_files/SPPT_1_WN.mom
+Total computing time: 0.00000 sec

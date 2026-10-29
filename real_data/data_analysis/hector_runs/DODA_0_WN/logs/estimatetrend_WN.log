@@ -1,0 +1,56 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/DODA_0_WN.mom
+Number of observations+gaps: 6189
+Percentage of gaps         : 13.25
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.25083 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-8819.922
+k         =10 + 0 + 1 = 11
+AIC       =17661.844
+BIC       =17734.317
+RMLE      =-8816.495
+BIC_c     =17820.039
+ln_det_I  =77.723
+ln_det_HH =84.577
+
+STD of the driving noise: 1.251
+bias : 226.199 +/- 0.050 mm (at 2018/4/13, 0:0:0.000)
+trend: 35.450 +/- 0.009 mm/year
+cos  365.250 : 1.842931 +/- 0.024564 mm
+sin  365.250 : -0.281949 +/- 0.024272 mm
+amp  365.250 : 1.864534 +/- 0.024417 mm
+pha  365.250 : -8.698690 +/- 0.735214 degrees
+cos  182.625 : -0.268321 +/- 0.024466 mm
+sin  182.625 : 0.108882 +/- 0.024164 mm
+amp  182.625 : 0.290594 +/- 0.024271 mm
+pha  182.625 : 157.933196 +/- 4.721155 degrees
+offset at 57975.6000 :    0.14 +/-  0.07 mm
+offset at 59886.3000 :    1.85 +/-  0.23 mm
+offset at 59953.2000 :   -0.60 +/-  0.23 mm
+offset at 61266.4000 :    0.64 +/-  0.22 mm
+--> ./mom_files/DODA_0_WN.mom
+Total computing time: 0.00000 sec

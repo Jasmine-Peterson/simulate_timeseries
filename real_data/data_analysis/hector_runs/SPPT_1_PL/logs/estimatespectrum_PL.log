@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/SPPT_1_PL.mom
+Number of observations+gaps: 3522
+Percentage of gaps         : 3.436
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 3522
+Number of data used   N : 3520
+Number of segments    K : 7
+Length of segments    L : 880
+U : 0.927
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1622
+Total variance in signal (time domain): 1.937
+Total variance in signal (spectrum)   : 1.842
+freq0: 1.3152e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

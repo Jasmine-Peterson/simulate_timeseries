@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/MTCV_1_PLWN.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.41
+after removal gaps, m=4956
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 1 bad points.
+after removal gaps, m=4955
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/MTCV_1_PLWN.mom

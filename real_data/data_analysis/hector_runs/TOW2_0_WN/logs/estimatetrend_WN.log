@@ -1,0 +1,58 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TOW2_0_WN.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 7.303
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.92656 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-22016.442
+k         =12 + 0 + 1 = 13
+AIC       =44058.884
+BIC       =44153.390
+RMLE      =-22008.139
+BIC_c     =44256.641
+ln_det_I  =91.251
+ln_det_HH =107.856
+
+STD of the driving noise: 1.927
+bias : 41.712 +/- 0.130 mm (at 2011/1/24, 12:0:0.000)
+trend: 28.820 +/- 0.009 mm/year
+cos  365.250 : 1.759967 +/- 0.026525 mm
+sin  365.250 : -1.319986 +/- 0.026566 mm
+amp  365.250 : 2.200126 +/- 0.026545 mm
+pha  365.250 : -36.876072 +/- 0.680779 degrees
+cos  182.625 : -0.087538 +/- 0.026483 mm
+sin  182.625 : -0.076670 +/- 0.026463 mm
+amp  182.625 : 0.119420 +/- 0.026107 mm
+pha  182.625 : -138.292866 +/- 18.771434 degrees
+offset at 51509.0000 :   -1.11 +/-  0.09 mm
+offset at 52548.3000 :   -0.78 +/-  0.08 mm
+offset at 54191.2000 :    0.94 +/-  0.10 mm
+offset at 54738.6000 :    1.39 +/-  0.10 mm
+offset at 55827.1000 :    1.47 +/-  0.09 mm
+offset at 57258.1000 :    2.95 +/-  0.09 mm
+--> ./mom_files/TOW2_0_WN.mom
+Total computing time: 22.00000 sec

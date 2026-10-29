@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/NEBO_2_GGM.mom
+Number of observations+gaps: 4443
+Percentage of gaps         : 6.347
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=3.343287e-08
+icount=42, z=4.395638e-20
+   44    0.22038 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.265e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-12646.018
+k         =6 + 1 + 1 = 8
+AIC       =25308.036
+BIC       =25358.704
+RMLE      =-12629.618
+BIC_c     =25387.835
+ln_det_I  =29.131
+ln_det_HH =61.931
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 9.67752 mm/yr^0.11019
+d         =   0.2204 +/- 0.0116
+kappa     =  -0.4408 +/- 0.0231
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 5.05115
+bias : 443.213 +/- 0.474 mm (at 2020/9/3, 0:0:0.000)
+trend: -1.062 +/- 0.095 mm/year
+cos  365.250 : 1.824982 +/- 0.270086 mm
+sin  365.250 : 0.312732 +/- 0.266034 mm
+amp  365.250 : 1.871092 +/- 0.266620 mm
+pha  365.250 : 9.780644 +/- 8.237006 degrees
+cos  182.625 : 1.157493 +/- 0.233033 mm
+sin  182.625 : -0.407053 +/- 0.229135 mm
+amp  182.625 : 1.248946 +/- 0.228943 mm
+pha  182.625 : -19.435123 +/- 10.801052 degrees
+--> ./mom_files/NEBO_2_GGM.mom
+Total computing time: 6.00000 sec

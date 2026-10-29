@@ -1,0 +1,77 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TID1_0_GGMWN.mom
+Number of observations+gaps: 11045
+Percentage of gaps         : 8.321
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.353243e-01
+icount=42, z=1.579494e+00
+icount=61, z=4.086772e-03
+icount=81, z=1.337759e-08
+icount=100, z=3.223009e-13
+icount=120, z=6.970816e-20
+  124    0.49943     0.37009 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.009e+04
+
+  Number of iterations = 124
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-20085.516
+k         =11 + 2 + 1 = 14
+AIC       =40199.031
+BIC       =40300.151
+RMLE      =-20060.378
+BIC_c     =40360.807
+ln_det_I  =50.656
+ln_det_HH =100.931
+
+Noise models
+------------
+GGM:
+fraction  = 0.50090
+sigma     = 3.61243 mm/yr^0.18505
+d         =   0.3701 +/- 0.0100
+kappa     =  -0.7402 +/- 0.0201
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.49910
+sigma     = 1.21009 mm
+No noise parameters to show
+
+STD of the driving noise: 1.71288
+bias : 108.174 +/- 0.791 mm (at 2011/8/14, 0:0:0.000)
+trend: 18.282 +/- 0.050 mm/year
+cos  365.250 : 2.184114 +/- 0.077033 mm
+sin  365.250 : -0.937595 +/- 0.076171 mm
+amp  365.250 : 2.378090 +/- 0.076582 mm
+pha  365.250 : -23.242363 +/- 1.812032 degrees
+cos  182.625 : 0.079066 +/- 0.060234 mm
+sin  182.625 : -0.117097 +/- 0.060308 mm
+amp  182.625 : 0.154983 +/- 0.056647 mm
+pha  182.625 : -55.789368 +/- 28.606456 degrees
+offset at 51632.2000 :   -1.49 +/-  0.50 mm
+offset at 53541.6000 :    0.25 +/-  0.47 mm
+offset at 54950.7000 :    0.09 +/-  0.44 mm
+offset at 57471.2000 :   -0.16 +/-  0.47 mm
+offset at 57877.7000 :    0.81 +/-  0.47 mm
+--> ./mom_files/TID1_0_GGMWN.mom
+Total computing time: 70.00000 sec

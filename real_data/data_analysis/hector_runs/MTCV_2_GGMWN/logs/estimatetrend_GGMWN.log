@@ -1,0 +1,74 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/MTCV_2_GGMWN.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.5
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=5.089072e-01
+icount=39, z=1.081785e-04
+icount=58, z=1.353431e-07
+icount=76, z=6.300614e-11
+icount=94, z=7.083839e-15
+icount=114, z=2.049307e-18
+  118    0.00000     0.37272 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.258e+04
+
+  Number of iterations = 118
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-12581.888
+k         =7 + 2 + 1 = 10
+AIC       =25183.776
+BIC       =25248.849
+RMLE      =-12560.254
+BIC_c     =25277.863
+ln_det_I  =27.014
+ln_det_HH =70.282
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 9.20191 mm/yr^0.18636
+d         =   0.3727 +/- 0.0000
+kappa     =  -0.7454 +/- 0.0000
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.00000
+sigma     = 0.00001 mm
+No noise parameters to show
+
+STD of the driving noise: 3.06415
+bias : 901.206 +/- 1.250 mm (at 2018/7/17, 0:0:0.000)
+trend: -0.225 +/- 0.151 mm/year
+cos  365.250 : 4.110076 +/- 0.272151 mm
+sin  365.250 : 1.217398 +/- 0.274952 mm
+amp  365.250 : 4.295319 +/- 0.273272 mm
+pha  365.250 : 16.524775 +/- 3.640308 degrees
+cos  182.625 : 0.323265 +/- 0.213337 mm
+sin  182.625 : 0.213832 +/- 0.211489 mm
+amp  182.625 : 0.451809 +/- 0.190609 mm
+pha  182.625 : 32.923974 +/- 39.162665 degrees
+offset at 57996.6000 :    0.23 +/-  1.18 mm
+--> ./mom_files/MTCV_2_GGMWN.mom
+Total computing time: 30.00000 sec

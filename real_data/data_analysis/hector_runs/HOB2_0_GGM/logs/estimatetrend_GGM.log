@@ -1,0 +1,69 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/HOB2_0_GGM.mom
+Number of observations+gaps: 11764
+Percentage of gaps         : 9.113
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=6.097795e-09
+icount=42, z=1.372193e-19
+   44    0.24397 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.124e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-21238.862
+k         =13 + 1 + 1 = 15
+AIC       =42507.725
+BIC       =42616.883
+RMLE      =-21214.701
+BIC_c     =42691.742
+ln_det_I  =60.859
+ln_det_HH =109.182
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 3.61609 mm/yr^0.12199
+d         =   0.2440 +/- 0.0072
+kappa     =  -0.4879 +/- 0.0143
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 1.76050
+bias : 499.728 +/- 0.479 mm (at 2010/8/19, 12:0:0.000)
+trend: 13.970 +/- 0.036 mm/year
+cos  365.250 : 1.811937 +/- 0.062959 mm
+sin  365.250 : -1.251136 +/- 0.063287 mm
+amp  365.250 : 2.202826 +/- 0.063110 mm
+pha  365.250 : -34.637972 +/- 1.619417 degrees
+cos  182.625 : -0.045778 +/- 0.053440 mm
+sin  182.625 : -0.097508 +/- 0.053409 mm
+amp  182.625 : 0.122137 +/- 0.048932 mm
+pha  182.625 : -105.766239 +/- 53.252093 degrees
+offset at 52361.4000 :    0.38 +/-  1.02 mm
+offset at 52366.4000 :   -0.74 +/-  1.02 mm
+offset at 53362.7000 :    4.17 +/-  0.39 mm
+offset at 53647.6000 :    0.13 +/-  0.39 mm
+offset at 54810.7000 :    1.70 +/-  0.33 mm
+offset at 57713.7000 :    0.71 +/-  0.32 mm
+offset at 59565.5000 :    3.87 +/-  0.32 mm
+--> ./mom_files/HOB2_0_GGM.mom
+Total computing time: 45.00000 sec

@@ -1,0 +1,14 @@
+Noise models
+------------
+GGM:
+fraction  = 0.42386
+sigma     = 2.79793 mm/yr^0.24099
+d         =   0.4820 +/- 0.0183
+kappa     =  -0.9640 +/- 0.0366
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.57614
+sigma     = 0.78691 mm
+No noise parameters to show
+

@@ -1,0 +1,54 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/LAKS_1_WN.mom
+Number of observations+gaps: 2091
+Percentage of gaps         : 2.822
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.24796 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-3333.391
+k         =8 + 0 + 1 = 9
+AIC       =6684.781
+BIC       =6735.332
+RMLE      =-3331.506
+BIC_c     =6801.256
+ln_det_I  =61.924
+ln_det_HH =65.693
+
+STD of the driving noise: 1.248
+bias : -368.793 +/- 0.086 mm (at 2023/11/23, 0:0:0.000)
+trend: 55.994 +/- 0.047 mm/year
+cos  365.250 : -1.813584 +/- 0.039671 mm
+sin  365.250 : -0.470063 +/- 0.040064 mm
+amp  365.250 : 1.873936 +/- 0.039863 mm
+pha  365.250 : -165.476524 +/- 1.211633 degrees
+cos  182.625 : 0.987423 +/- 0.039308 mm
+sin  182.625 : 0.702191 +/- 0.039533 mm
+amp  182.625 : 1.212283 +/- 0.039410 mm
+pha  182.625 : 35.439412 +/- 1.853747 degrees
+offset at 60143.1000 :   -0.44 +/-  0.12 mm
+offset at 60656.7000 :   -0.80 +/-  0.11 mm
+--> ./mom_files/LAKS_1_WN.mom
+Total computing time: 0.00000 sec

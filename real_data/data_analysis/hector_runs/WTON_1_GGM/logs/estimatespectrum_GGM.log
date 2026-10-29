@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/WTON_1_GGM.mom
+Number of observations+gaps: 3723
+Percentage of gaps         : 2.632
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 3723
+Number of data used   N : 3720
+Number of segments    K : 7
+Length of segments    L : 930
+U : 0.9277
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1578
+Total variance in signal (time domain): 1.87
+Total variance in signal (spectrum)   : 1.826
+freq0: 1.2445e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

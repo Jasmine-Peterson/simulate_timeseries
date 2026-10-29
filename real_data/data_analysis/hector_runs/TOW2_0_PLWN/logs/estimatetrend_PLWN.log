@@ -1,0 +1,76 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TOW2_0_PLWN.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 7.303
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=4.268896e+00
+icount=41, z=1.841674e-04
+icount=59, z=4.055815e-09
+icount=79, z=1.244277e-14
+icount=97, z=8.012402e-20
+  101    0.38005     0.37379 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.051e+04
+
+  Number of iterations = 101
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-20507.121
+k         =12 + 2 + 1 = 15
+AIC       =41044.242
+BIC       =41153.288
+RMLE      =-20478.188
+BIC_c     =41215.278
+ln_det_I  =49.990
+ln_det_HH =107.856
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.68399
+sigma     = 4.07446 mm/yr^0.18689
+d         = 0.3738 +/- 0.0088
+kappa     = -0.7476 +/- 0.0175
+
+White:
+fraction  = 0.31601
+sigma     = 0.91931 mm
+No noise parameters to show
+
+STD of the driving noise: 1.63536
+bias : 43.411 +/- 0.909 mm (at 2011/1/24, 12:0:0.000)
+trend: 28.930 +/- 0.054 mm/year
+cos  365.250 : 1.796552 +/- 0.084041 mm
+sin  365.250 : -1.342628 +/- 0.083454 mm
+amp  365.250 : 2.244386 +/- 0.083719 mm
+pha  365.250 : -36.791337 +/- 2.106597 degrees
+cos  182.625 : -0.089694 +/- 0.065172 mm
+sin  182.625 : -0.093107 +/- 0.065011 mm
+amp  182.625 : 0.147153 +/- 0.059444 mm
+pha  182.625 : -108.449388 +/- 79.475264 degrees
+offset at 51509.0000 :   -1.58 +/-  0.49 mm
+offset at 52548.3000 :   -1.14 +/-  0.48 mm
+offset at 54191.2000 :    1.39 +/-  0.50 mm
+offset at 54738.6000 :    0.49 +/-  0.51 mm
+offset at 55827.1000 :    0.77 +/-  0.50 mm
+offset at 57258.1000 :    1.68 +/-  0.50 mm
+--> ./mom_files/TOW2_0_PLWN.mom
+Total computing time: 1762.00000 sec

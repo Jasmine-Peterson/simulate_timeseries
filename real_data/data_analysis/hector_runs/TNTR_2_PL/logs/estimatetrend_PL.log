@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TNTR_2_PL.mom
+Number of observations+gaps: 5802
+Percentage of gaps         : 3.275
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.453120e-08
+icount=42, z=8.007108e-20
+   44    0.26914 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.663e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-16626.022
+k         =7 + 1 + 1 = 9
+AIC       =33270.044
+BIC       =33329.738
+RMLE      =-16605.374
+BIC_c     =33360.668
+ln_det_I  =28.930
+ln_det_HH =70.227
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 10.34772 mm/yr^0.13457
+d         = 0.2691 +/- 0.0089
+kappa     = -0.5383 +/- 0.0178
+
+STD of the driving noise: 4.6773
+bias : 78.287 +/- 0.697 mm (at 2018/10/24, 12:0:0.000)
+trend: -0.835 +/- 0.107 mm/year
+cos  365.250 : 3.041712 +/- 0.261087 mm
+sin  365.250 : 1.061218 +/- 0.260542 mm
+amp  365.250 : 3.232096 +/- 0.260384 mm
+pha  365.250 : 19.272213 +/- 4.603375 degrees
+cos  182.625 : 0.418911 +/- 0.216335 mm
+sin  182.625 : 0.001740 +/- 0.216728 mm
+amp  182.625 : 0.480174 +/- 0.196709 mm
+pha  182.625 : 0.249266 +/- 36.023062 degrees
+offset at 60297.0000 :    0.52 +/-  1.03 mm
+--> ./mom_files/TNTR_2_PL.mom
+Total computing time: 4.00000 sec

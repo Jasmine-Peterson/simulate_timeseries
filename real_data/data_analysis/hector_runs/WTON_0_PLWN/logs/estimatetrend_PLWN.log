@@ -1,0 +1,70 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/WTON_0_PLWN.mom
+Number of observations+gaps: 3723
+Percentage of gaps         : 2.605
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=2.132105e-01
+icount=40, z=1.062926e-04
+icount=60, z=1.499447e-09
+icount=80, z=6.819642e-16
+   84    0.36650     0.38270 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 5367
+
+  Number of iterations = 84
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-5367.357
+k         =7 + 2 + 1 = 10
+AIC       =10754.714
+BIC       =10816.673
+RMLE      =-5354.585
+BIC_c     =10859.086
+ln_det_I  =40.413
+ln_det_HH =65.957
+
+Noise models
+------------
+Powerlaw:
+fraction  = 0.70361
+sigma     = 2.70194 mm/yr^0.19135
+d         = 0.3827 +/- 0.0144
+kappa     = -0.7654 +/- 0.0288
+
+White:
+fraction  = 0.29639
+sigma     = 0.56701 mm
+No noise parameters to show
+
+STD of the driving noise: 1.04150
+bias : -594.426 +/- 0.487 mm (at 2021/8/29, 0:0:0.000)
+trend: 20.254 +/- 0.084 mm/year
+cos  365.250 : 2.518529 +/- 0.097420 mm
+sin  365.250 : -0.890128 +/- 0.097501 mm
+amp  365.250 : 2.672980 +/- 0.097428 mm
+pha  365.250 : -19.472733 +/- 2.060735 degrees
+cos  182.625 : -0.087089 +/- 0.075041 mm
+sin  182.625 : -0.231439 +/- 0.075141 mm
+amp  182.625 : 0.259003 +/- 0.073098 mm
+pha  182.625 : -110.627127 +/- 19.873186 degrees
+offset at 59373.6000 :    0.64 +/-  0.44 mm
+--> ./mom_files/WTON_0_PLWN.mom
+Total computing time: 16.00000 sec

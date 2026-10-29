@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/RAVN_0_WN.mom
+Number of observations+gaps: 6036
+Percentage of gaps         : 3.446
+after removal gaps, m=5828
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 1 bad points.
+after removal gaps, m=5827
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/RAVN_0_WN.mom

@@ -1,0 +1,76 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TOW2_1_GGMWN.mom
+Number of observations+gaps: 11448
+Percentage of gaps         : 6.385
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=1.384662e+00
+icount=40, z=2.477677e-05
+icount=60, z=1.171678e-11
+icount=79, z=1.650407e-15
+   83    0.32695     0.41432 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2.02e+04
+
+  Number of iterations = 83
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-20202.676
+k         =12 + 2 + 1 = 15
+AIC       =40435.351
+BIC       =40544.545
+RMLE      =-20171.495
+BIC_c     =40602.040
+ln_det_I  =45.495
+ln_det_HH =107.856
+
+Noise models
+------------
+GGM:
+fraction  = 0.75863
+sigma     = 4.61306 mm/yr^0.20716
+d         =   0.4143 +/- 0.0084
+kappa     =  -0.8286 +/- 0.0168
+1-phi     = 6.900000e-06 (fixed)
+
+White:
+fraction  = 0.24137
+sigma     = 0.76639 mm
+No noise parameters to show
+
+STD of the driving noise: 1.55995
+bias : 620.634 +/- 1.098 mm (at 2011/1/24, 12:0:0.000)
+trend: 56.044 +/- 0.067 mm/year
+cos  365.250 : -1.691429 +/- 0.098824 mm
+sin  365.250 : -0.665210 +/- 0.098086 mm
+amp  365.250 : 1.820205 +/- 0.098383 mm
+pha  365.250 : -158.553116 +/- 3.072449 degrees
+cos  182.625 : 1.117440 +/- 0.074242 mm
+sin  182.625 : 0.240435 +/- 0.074055 mm
+amp  182.625 : 1.145421 +/- 0.074070 mm
+pha  182.625 : 12.166017 +/- 3.678451 degrees
+offset at 51509.0000 :   -2.92 +/-  0.59 mm
+offset at 52548.3000 :   -1.31 +/-  0.58 mm
+offset at 54191.2000 :    1.28 +/-  0.60 mm
+offset at 54738.6000 :   -0.12 +/-  0.60 mm
+offset at 55827.1000 :    4.11 +/-  0.60 mm
+offset at 57258.1000 :    1.29 +/-  0.59 mm
+--> ./mom_files/TOW2_1_GGMWN.mom
+Total computing time: 1034.00000 sec

@@ -1,0 +1,67 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/JAB2_2_GGM.mom
+Number of observations+gaps: 6610
+Percentage of gaps         : 7.307
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=6.097979e-08
+icount=42, z=4.894262e-20
+   44    0.23909 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.95e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-19502.141
+k         =11 + 1 + 1 = 13
+AIC       =39030.282
+BIC       =39117.648
+RMLE      =-19468.671
+BIC_c     =39153.284
+ln_det_I  =25.635
+ln_det_HH =92.576
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 11.80310 mm/yr^0.11954
+d         =   0.2391 +/- 0.0078
+kappa     =  -0.4782 +/- 0.0157
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 5.82982
+bias : 547.505 +/- 2.660 mm (at 2017/9/15, 12:0:0.000)
+trend: -0.023 +/- 0.176 mm/year
+cos  365.250 : -1.171173 +/- 0.276949 mm
+sin  365.250 : -1.678657 +/- 0.276444 mm
+amp  365.250 : 2.065626 +/- 0.275405 mm
+pha  365.250 : -125.017116 +/- 7.771860 degrees
+cos  182.625 : 1.119321 +/- 0.232648 mm
+sin  182.625 : -0.888495 +/- 0.233869 mm
+amp  182.625 : 1.448260 +/- 0.231654 mm
+pha  182.625 : -38.524125 +/- 9.368410 degrees
+offset at 54798.7000 :   -9.30 +/-  2.45 mm
+offset at 54993.6000 :    0.72 +/-  1.73 mm
+offset at 55631.2000 :   -4.42 +/-  1.15 mm
+offset at 57468.2000 :   -0.94 +/-  1.28 mm
+offset at 59953.2000 :   -2.68 +/-  1.17 mm
+--> ./mom_files/JAB2_2_GGM.mom
+Total computing time: 9.00000 sec

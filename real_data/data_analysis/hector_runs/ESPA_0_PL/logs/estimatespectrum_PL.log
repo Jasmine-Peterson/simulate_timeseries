@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/ESPA_0_PL.mom
+Number of observations+gaps: 6687
+Percentage of gaps         : 7.193
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 6687
+Number of data used   N : 6684
+Number of segments    K : 7
+Length of segments    L : 1671
+U : 0.9268
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1177
+Total variance in signal (time domain): 1.104
+Total variance in signal (spectrum)   : 1.018
+freq0: 6.9264e-09
+freq1: 5.7836e-06
+--> estimatespectrum.out

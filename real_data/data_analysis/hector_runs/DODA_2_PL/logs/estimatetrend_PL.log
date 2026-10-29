@@ -1,0 +1,65 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/DODA_2_PL.mom
+Number of observations+gaps: 6189
+Percentage of gaps         : 13.46
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.763851e-08
+icount=42, z=5.601005e-20
+   44    0.28564 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.548e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-15481.567
+k         =10 + 1 + 1 = 12
+AIC       =30987.134
+BIC       =31066.166
+RMLE      =-15452.256
+BIC_c     =31100.122
+ln_det_I  =25.956
+ln_det_HH =84.577
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 10.09769 mm/yr^0.14282
+d         = 0.2856 +/- 0.0088
+kappa     = -0.5713 +/- 0.0175
+
+STD of the driving noise: 4.3474
+bias : 517.326 +/- 1.037 mm (at 2018/4/13, 0:0:0.000)
+trend: -0.094 +/- 0.160 mm/year
+cos  365.250 : 0.838042 +/- 0.263907 mm
+sin  365.250 : -3.531988 +/- 0.261832 mm
+amp  365.250 : 3.639579 +/- 0.262523 mm
+pha  365.250 : -76.723031 +/- 4.132080 degrees
+cos  182.625 : 0.927295 +/- 0.216304 mm
+sin  182.625 : -1.541315 +/- 0.215671 mm
+amp  182.625 : 1.811772 +/- 0.215196 mm
+pha  182.625 : -59.069800 +/- 6.851033 degrees
+offset at 57975.6000 :    0.50 +/-  1.13 mm
+offset at 59886.3000 :    2.42 +/-  1.94 mm
+offset at 59953.2000 :   -3.38 +/-  1.93 mm
+offset at 61266.4000 :   -1.46 +/-  1.79 mm
+--> ./mom_files/DODA_2_PL.mom
+Total computing time: 9.00000 sec

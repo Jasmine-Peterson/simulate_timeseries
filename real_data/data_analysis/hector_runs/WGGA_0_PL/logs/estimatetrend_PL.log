@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/WGGA_0_PL.mom
+Number of observations+gaps: 5802
+Percentage of gaps         : 2.861
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=6.337223e-08
+icount=42, z=2.038338e-20
+   44    0.35690 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 7733
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-7733.159
+k         =6 + 1 + 1 = 8
+AIC       =15482.319
+BIC       =15535.414
+RMLE      =-7722.341
+BIC_c     =15577.846
+ln_det_I  =42.432
+ln_det_HH =64.067
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 2.73072 mm/yr^0.17845
+d         = 0.3569 +/- 0.0097
+kappa     = -0.7138 +/- 0.0193
+
+STD of the driving noise: 0.9528
+bias : -772.297 +/- 0.332 mm (at 2018/10/24, 12:0:0.000)
+trend: 19.428 +/- 0.034 mm/year
+cos  365.250 : 1.201932 +/- 0.075733 mm
+sin  365.250 : -1.138862 +/- 0.075418 mm
+amp  365.250 : 1.657518 +/- 0.075536 mm
+pha  365.250 : -43.484602 +/- 2.579742 degrees
+cos  182.625 : -0.160975 +/- 0.058991 mm
+sin  182.625 : -0.274935 +/- 0.059107 mm
+amp  182.625 : 0.324116 +/- 0.058520 mm
+pha  182.625 : -120.521971 +/- 10.725923 degrees
+--> ./mom_files/WGGA_0_PL.mom
+Total computing time: 4.00000 sec

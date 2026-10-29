@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/CNBN_2_GGMWN.mom
+Number of observations+gaps: 3910
+Percentage of gaps         : 2.685
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 3910
+Number of data used   N : 3908
+Number of segments    K : 7
+Length of segments    L : 977
+U : 0.9272
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1539
+Total variance in signal (time domain): 24.11
+Total variance in signal (spectrum)   : 23.01
+freq0: 1.1847e-08
+freq1: 5.7811e-06
+--> estimatespectrum.out

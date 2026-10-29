@@ -1,0 +1,52 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/NEBO_0_WN.mom
+Number of observations+gaps: 4443
+Percentage of gaps         : 6.28
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.57591 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-7802.372
+k         =6 + 0 + 1 = 7
+AIC       =15618.745
+BIC       =15663.084
+RMLE      =-7799.468
+BIC_c     =15719.206
+ln_det_I  =56.121
+ln_det_HH =61.931
+
+STD of the driving noise: 1.576
+bias : 155.116 +/- 0.024 mm (at 2020/9/3, 0:0:0.000)
+trend: 27.121 +/- 0.007 mm/year
+cos  365.250 : 2.060499 +/- 0.034840 mm
+sin  365.250 : -1.152397 +/- 0.034377 mm
+amp  365.250 : 2.361117 +/- 0.034606 mm
+pha  365.250 : -29.223158 +/- 0.823849 degrees
+cos  182.625 : -0.239979 +/- 0.034758 mm
+sin  182.625 : -0.186716 +/- 0.034392 mm
+amp  182.625 : 0.306033 +/- 0.034461 mm
+pha  182.625 : -142.180473 +/- 6.511493 degrees
+--> ./mom_files/NEBO_0_WN.mom
+Total computing time: 0.00000 sec

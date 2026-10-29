@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/TOMP_1_PL.mom
+Number of observations+gaps: 5048
+Percentage of gaps         : 6.022
+after removal gaps, m=4744
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 2 bad points.
+after removal gaps, m=4742
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/TOMP_1_PL.mom

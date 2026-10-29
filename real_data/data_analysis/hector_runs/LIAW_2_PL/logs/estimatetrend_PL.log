@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/LIAW_2_PL.mom
+Number of observations+gaps: 6568
+Percentage of gaps         : 5.71
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=6.889027e-08
+icount=42, z=2.646978e-21
+   44    0.32059 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.719e+04
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-17186.952
+k         =7 + 1 + 1 = 9
+AIC       =34391.905
+BIC       =34452.486
+RMLE      =-17165.351
+BIC_c     =34482.480
+ln_det_I  =27.995
+ln_det_HH =71.198
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 9.98431 mm/yr^0.16030
+d         = 0.3206 +/- 0.0102
+kappa     = -0.6412 +/- 0.0204
+
+STD of the driving noise: 3.8774
+bias : 251.077 +/- 1.042 mm (at 2017/10/6, 12:0:0.000)
+trend: -0.677 +/- 0.135 mm/year
+cos  365.250 : 0.692665 +/- 0.255069 mm
+sin  365.250 : 2.141017 +/- 0.252560 mm
+amp  365.250 : 2.264635 +/- 0.252995 mm
+pha  365.250 : 72.183538 +/- 6.502417 degrees
+cos  182.625 : -0.312585 +/- 0.202971 mm
+sin  182.625 : -0.618605 +/- 0.203672 mm
+amp  182.625 : 0.723685 +/- 0.198347 mm
+pha  182.625 : -116.717465 +/- 19.757513 degrees
+offset at 58923.2000 :   -1.85 +/-  1.40 mm
+--> ./mom_files/LIAW_2_PL.mom
+Total computing time: 4.00000 sec

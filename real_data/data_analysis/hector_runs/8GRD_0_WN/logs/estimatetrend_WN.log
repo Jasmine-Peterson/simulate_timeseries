@@ -1,0 +1,52 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/8GRD_0_WN.mom
+Number of observations+gaps: 1838
+Percentage of gaps         : 8.923
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+performing Ordinary Least-Squares
+
+Noise models
+------------
+White:
+fraction  = 1.00000
+sigma     = 1.33456 mm
+No noise parameters to show
+
+
+Likelihood value
+--------------------
+min log(L)=-2858.417
+k         =6 + 0 + 1 = 7
+AIC       =5730.833
+BIC       =5768.794
+RMLE      =-2856.403
+BIC_c     =5819.611
+ln_det_I  =50.817
+ln_det_HH =54.844
+
+STD of the driving noise: 1.335
+bias : 199.877 +/- 0.033 mm (at 2024/3/28, 12:0:0.000)
+trend: 39.920 +/- 0.023 mm/year
+cos  365.250 : 0.415546 +/- 0.046111 mm
+sin  365.250 : -0.299162 +/- 0.046772 mm
+amp  365.250 : 0.514142 +/- 0.046345 mm
+pha  365.250 : -35.789124 +/- 5.155774 degrees
+cos  182.625 : -0.095216 +/- 0.046444 mm
+sin  182.625 : 0.131664 +/- 0.046107 mm
+amp  182.625 : 0.169232 +/- 0.045218 mm
+pha  182.625 : 125.398177 +/- 20.296578 degrees
+--> ./mom_files/8GRD_0_WN.mom
+Total computing time: 0.00000 sec

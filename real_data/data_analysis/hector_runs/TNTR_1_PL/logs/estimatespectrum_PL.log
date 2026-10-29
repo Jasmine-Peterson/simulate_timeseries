@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/TNTR_1_PL.mom
+Number of observations+gaps: 5802
+Percentage of gaps         : 3.292
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 5802
+Number of data used   N : 5800
+Number of segments    K : 7
+Length of segments    L : 1450
+U : 0.9275
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1263
+Total variance in signal (time domain): 2.955
+Total variance in signal (spectrum)   : 2.947
+freq0: 7.9821e-09
+freq1: 5.7870e-06
+--> estimatespectrum.out

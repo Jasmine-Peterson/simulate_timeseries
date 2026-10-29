@@ -1,0 +1,62 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/MTCV_0_PL.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.41
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.252502e-08
+icount=42, z=2.482617e-20
+   44    0.36054 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 6065
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-6065.372
+k         =7 + 1 + 1 = 9
+AIC       =12148.744
+BIC       =12207.319
+RMLE      =-6053.249
+BIC_c     =12255.355
+ln_det_I  =46.036
+ln_det_HH =70.282
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 2.37790 mm/yr^0.18027
+d         = 0.3605 +/- 0.0103
+kappa     = -0.7211 +/- 0.0207
+
+STD of the driving noise: 0.8208
+bias : 747.561 +/- 0.338 mm (at 2018/7/17, 0:0:0.000)
+trend: 31.413 +/- 0.038 mm/year
+cos  365.250 : 2.085473 +/- 0.069424 mm
+sin  365.250 : -0.207663 +/- 0.070157 mm
+amp  365.250 : 2.096949 +/- 0.069771 mm
+pha  365.250 : -5.685432 +/- 1.891760 degrees
+cos  182.625 : -0.301779 +/- 0.054864 mm
+sin  182.625 : -0.056361 +/- 0.054395 mm
+amp  182.625 : 0.311899 +/- 0.054180 mm
+pha  182.625 : -115.656529 +/- 121.914093 degrees
+offset at 57996.6000 :    0.48 +/-  0.30 mm
+--> ./mom_files/MTCV_0_PL.mom
+Total computing time: 9.00000 sec

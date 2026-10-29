@@ -1,0 +1,17 @@
+
+**************************************
+    removeoutliers, version 2.1
+**************************************
+Data format: MJD, Observations, Model
+Filename                   : ./obs_files/CNBN_2_GGMWN.mom
+Number of observations+gaps: 3910
+Percentage of gaps         : 2.634
+after removal gaps, m=3807
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 2 bad points.
+after removal gaps, m=3805
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+Found 0 bad points.
+--> ./pre_files/CNBN_2_GGMWN.mom

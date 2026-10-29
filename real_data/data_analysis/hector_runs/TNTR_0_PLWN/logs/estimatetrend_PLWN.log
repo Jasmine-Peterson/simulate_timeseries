@@ -1,0 +1,72 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+1) White
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/TNTR_0_PLWN.mom
+Number of observations+gaps: 5802
+Percentage of gaps         : 3.568
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=21, z=1.890070e-02
+icount=40, z=9.042999e-06
+icount=60, z=6.067005e-10
+icount=78, z=9.937523e-14
+icount=97, z=2.596749e-16
+  101    0.00008     0.28602 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 1.017e+04
+
+  Number of iterations = 101
+  Number of restarts =   0
+Cannot compute Fisher matrix: out of range
+
+Likelihood value
+--------------------
+min log(L)=-10171.647
+k         =7 + 2 + 1 = 10
+AIC       =20363.294
+BIC       =20429.590
+RMLE      =-10158.387
+BIC_c     =20475.296
+ln_det_I  =43.706
+ln_det_HH =70.227
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 3.46159 mm/yr^0.14301
+d         = 0.2860 +/- 0.0000
+kappa     = -0.5720 +/- 0.0000
+
+White:
+fraction  = 0.00000
+sigma     = 0.00020 mm
+No noise parameters to show
+
+STD of the driving noise: 1.48867
+bias : 294.092 +/- 0.260 mm (at 2018/10/24, 12:0:0.000)
+trend: 21.352 +/- 0.038 mm/year
+cos  365.250 : 2.759279 +/- 0.088987 mm
+sin  365.250 : -0.857466 +/- 0.088799 mm
+amp  365.250 : 2.890808 +/- 0.088872 mm
+pha  365.250 : -17.268477 +/- 1.735241 degrees
+cos  182.625 : -0.164052 +/- 0.072880 mm
+sin  182.625 : -0.068337 +/- 0.073010 mm
+amp  182.625 : 0.193577 +/- 0.068939 mm
+pha  182.625 : -95.763971 +/- 119.866782 degrees
+offset at 60297.0000 :   -0.39 +/-  0.36 mm
+--> ./mom_files/TNTR_0_PLWN.mom
+Total computing time: 8.00000 sec

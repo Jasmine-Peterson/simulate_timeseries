@@ -1,0 +1,23 @@
+
+************************************
+    estimatespectrum, version 2.1
+************************************
+Data format: MJD, Observations, Model
+Filename                   : ./mom_files/SYM1_0_PL.mom
+Number of observations+gaps: 4416
+Percentage of gaps         : 2.672
+window function : Parzen
+Could not find label: Fraction
+A fraction of 0.1 is used.
+Number of data points n : 4416
+Number of data used   N : 4416
+Number of segments    K : 7
+Length of segments    L : 1104
+U : 0.9272
+dt: 8.64e+04
+scale for G to get Amplitude (mm): 0.1448
+Total variance in signal (time domain): 1.84
+Total variance in signal (spectrum)   : 1.821
+freq0: 1.0484e-08
+freq1: 5.7870e-06
+--> estimatespectrum.out

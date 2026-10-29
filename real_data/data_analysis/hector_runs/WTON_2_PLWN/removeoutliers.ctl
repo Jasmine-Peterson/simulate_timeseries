@@ -1,0 +1,13 @@
+DataFile              WTON_2_PLWN.mom
+DataDirectory         ./obs_files
+OutputFile            ./pre_files/WTON_2_PLWN.mom
+interpolate           no
+seasonalsignal        yes
+halfseasonalsignal    yes
+estimateoffsets       yes
+estimatepostseismic   yes
+estimateslowslipevent yes
+ScaleFactor           1.0
+PhysicalUnit          mm
+IQ_factor             3
+JSON                  yes

@@ -1,0 +1,63 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) GGM
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/MTCV_0_GGM.mom
+Number of observations+gaps: 6001
+Percentage of gaps         : 17.41
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=6.434206e-08
+icount=42, z=6.130484e-20
+   44    0.36073 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 6065
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-6065.227
+k         =7 + 1 + 1 = 9
+AIC       =12148.455
+BIC       =12207.030
+RMLE      =-6053.242
+BIC_c     =12255.341
+ln_det_I  =46.312
+ln_det_HH =70.282
+
+Noise models
+------------
+GGM:
+fraction  = 1.00000
+sigma     = 2.37922 mm/yr^0.18036
+d         =   0.3607 +/- 0.0104
+kappa     =  -0.7215 +/- 0.0207
+1-phi     = 6.900000e-06 (fixed)
+
+STD of the driving noise: 0.82080
+bias : 747.561 +/- 0.304 mm (at 2018/7/17, 0:0:0.000)
+trend: 31.413 +/- 0.038 mm/year
+cos  365.250 : 2.085489 +/- 0.069477 mm
+sin  365.250 : -0.207667 +/- 0.070210 mm
+amp  365.250 : 2.096967 +/- 0.069824 mm
+pha  365.250 : -5.685490 +/- 1.893173 degrees
+cos  182.625 : -0.301785 +/- 0.054899 mm
+sin  182.625 : -0.056373 +/- 0.054430 mm
+amp  182.625 : 0.311912 +/- 0.054214 mm
+pha  182.625 : -115.654559 +/- 121.910211 degrees
+offset at 57996.6000 :    0.48 +/-  0.30 mm
+--> ./mom_files/MTCV_0_GGM.mom
+Total computing time: 12.00000 sec

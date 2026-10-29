@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/GRO3_0_PL.mom
+Number of observations+gaps: 3261
+Percentage of gaps         : 4.906
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=1.822910e-09
+icount=42, z=4.135903e-23
+   44    0.27977 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 5207
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-5207.035
+k         =6 + 1 + 1 = 8
+AIC       =10430.070
+BIC       =10478.386
+RMLE      =-5197.187
+BIC_c     =10518.141
+ln_det_I  =39.755
+ln_det_HH =59.451
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 2.95641 mm/yr^0.13988
+d         = 0.2798 +/- 0.0126
+kappa     = -0.5595 +/- 0.0252
+
+STD of the driving noise: 1.2951
+bias : 163.575 +/- 0.230 mm (at 2022/4/17, 0:0:0.000)
+trend: 34.188 +/- 0.054 mm/year
+cos  365.250 : 3.390954 +/- 0.100814 mm
+sin  365.250 : -0.743554 +/- 0.100234 mm
+amp  365.250 : 3.472974 +/- 0.100503 mm
+pha  365.250 : -12.370585 +/- 1.630875 degrees
+cos  182.625 : -0.128227 +/- 0.082920 mm
+sin  182.625 : 0.073985 +/- 0.082833 mm
+amp  182.625 : 0.173705 +/- 0.074023 mm
+pha  182.625 : 85.426494 +/- 116.383405 degrees
+--> ./mom_files/GRO3_0_PL.mom
+Total computing time: 20.00000 sec

@@ -1,0 +1,61 @@
+
+************************************
+    estimatetrend, version 2.1
+************************************
+0) Powerlaw
+Data format: MJD, Observations, Model
+Filename                   : ./pre_files/8GRD_0_PL.mom
+Number of observations+gaps: 1838
+Percentage of gaps         : 8.923
+
+----------------
+  AmmarGrag
+----------------
+No Polynomial degree set, using offset + linear trend
+No extra periodic signal is included.
+
+Number of CPU's used (threads) = 8
+
+icount=22, z=4.969467e-09
+icount=42, z=8.339635e-21
+   44    0.20571 
+  Return code IFAULT = 0
+
+  Estimate of minimizing value X*:
+  F(X*) = 2753
+
+  Number of iterations = 44
+  Number of restarts =   0
+
+Likelihood value
+--------------------
+min log(L)=-2752.826
+k         =6 + 1 + 1 = 8
+AIC       =5521.652
+BIC       =5565.035
+RMLE      =-2745.588
+BIC_c     =5605.403
+ln_det_I  =40.368
+ln_det_HH =54.844
+
+Noise models
+------------
+Powerlaw:
+fraction  = 1.00000
+sigma     = 2.29617 mm/yr^0.10286
+d         = 0.2057 +/- 0.0170
+kappa     = -0.4114 +/- 0.0339
+
+STD of the driving noise: 1.2515
+bias : 199.838 +/- 0.137 mm (at 2024/3/28, 12:0:0.000)
+trend: 39.958 +/- 0.068 mm/year
+cos  365.250 : 0.436119 +/- 0.098119 mm
+sin  365.250 : -0.282650 +/- 0.096789 mm
+amp  365.250 : 0.528925 +/- 0.096559 mm
+pha  365.250 : -33.059715 +/- 10.788068 degrees
+cos  182.625 : -0.109173 +/- 0.084448 mm
+sin  182.625 : 0.100452 +/- 0.085011 mm
+amp  182.625 : 0.175189 +/- 0.075341 mm
+pha  182.625 : 99.123603 +/- 92.643675 degrees
+--> ./mom_files/8GRD_0_PL.mom
+Total computing time: 1.00000 sec
