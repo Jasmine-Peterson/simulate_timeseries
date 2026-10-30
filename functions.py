@@ -270,7 +270,7 @@ def sample_segment(dist_file):
     segment_sample = int(np.round(dist.rvs(shape, loc=loc, scale=scale)))
     return segment_sample
 
-def gap_locations(sizes_of_gaps):
+def gap_locations(sizes_of_gaps, dist_file):
 
     num_of_gaps = len(sizes_of_gaps)
 
@@ -283,7 +283,7 @@ def gap_locations(sizes_of_gaps):
 
     for i in range(num_of_gaps):
 
-        segment_days = sample_segment()
+        segment_days = sample_segment(dist_file)
 
         current_time += segment_days
 

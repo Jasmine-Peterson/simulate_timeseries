@@ -1,4 +1,4 @@
-SimulationDir              /home/jasminep/working/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS44_North/simulated_files/
+SimulationDir              /working/jasminep/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS44_North/simulated_files/
 SimulationLabel         FS44_North
 NumberOfSimulations            1
 NumberOfPoints           9132

@@ -1,4 +1,4 @@
-SimulationDir              /home/jasminep/working/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS36_East/simulated_files/
+SimulationDir              /working/jasminep/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS36_East/simulated_files/
 SimulationLabel         FS36_East
 NumberOfSimulations            1
 NumberOfPoints           9132

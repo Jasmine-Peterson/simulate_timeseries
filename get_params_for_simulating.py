@@ -3,7 +3,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import pathlib as pl
 import json
-import paths as path
+import paths as paths
+import shutil
 
 np.random.seed(42)
 
@@ -28,7 +29,7 @@ def Noise_parameters_into_data(site, noisetype):
     #noises: PLWN, PL, WN, GGM, GGMWN, AR1, AR3, AR5, ARF11
     direction = what_direction(site)
 
-    run_dir = path.hector_run_dir / f"{site}_{noisetype}"
+    run_dir = paths.hector_run_dir / f"{site}_{noisetype}"
     estimatetrend_json_file = run_dir / "estimatetrend.json"
 
     with open(estimatetrend_json_file) as f:
@@ -100,7 +101,7 @@ noise_param_up=[]
 
 
 #for each summary file, find the best noise and make a file with all parameters for that best noise
-for summary_file in path.param_sum_dir.glob("*.csv"):
+for summary_file in paths.param_sum_dir.glob("*.csv"):
 
     basename = summary_file.stem[:6]
 
@@ -137,15 +138,22 @@ for summary_file in path.param_sum_dir.glob("*.csv"):
         f"chosen={chosen_noise}"
     )
 
-    run_dir = path.hector_run_dir / f"{basename}_{best_noise}"
-    fig_dir = run_dir / "figures"
+    run_dir = paths.hector_run_dir / f"{basename}_{chosen_noise}"
 
+    mom_dir = run_dir/"mom_files"
+    fig_dir = run_dir / "figures"
+    #copy mom file for chosen noise to best_noise_dir
+    good_file = mom_dir/f"{basename}_{chosen_noise}.mom"
+
+    new_good_file = paths.best_noise_dir/good_file.name
+    shutil.copy(good_file, new_good_file)
     
 
     #copy the figures to the global_best_figures directory
     for fig_file in fig_dir.glob("*.png"):
-        new_fig_file = path.best_noise_fig_dir / f"{basename}_{chosen_noise}_{fig_file.name}"
-        fig_file.rename(new_fig_file)
+        new_fig_file = paths.best_noise_fig_dir / f"{basename}_{chosen_noise}_triple_plot.png"
+        shutil.copy(fig_file, new_fig_file)
+
 
     estimatetrend_json_file = run_dir / "estimatetrend.json"
     with open(estimatetrend_json_file) as f:
@@ -172,10 +180,10 @@ noise_param_north_df =pd.DataFrame( noise_param_north, columns = noise_parameter
 noise_param_up_df =pd.DataFrame( noise_param_up, columns = noise_parameters_headers)
 
 ##save a copy
-noise_parameters_df.to_csv(path.param_dir /"noise_parameters_all.csv", index=False)
-noise_param_east_df.to_csv(path.param_dir /"noise_parameters_east.csv", index=False)
-noise_param_north_df.to_csv(path.param_dir /"noise_parameters_north.csv", index=False)
-noise_param_up_df.to_csv(path.param_dir /"noise_parameters_up.csv", index=False)
+noise_parameters_df.to_csv(paths.param_dir /"noise_parameters_all.csv", index=False)
+noise_param_east_df.to_csv(paths.param_dir /"noise_parameters_east.csv", index=False)
+noise_param_north_df.to_csv(paths.param_dir /"noise_parameters_north.csv", index=False)
+noise_param_up_df.to_csv(paths.param_dir /"noise_parameters_up.csv", index=False)
     
 
 ##pick noise type for sythetic sites
@@ -279,12 +287,12 @@ synthetic_stations_anon_df = pd.DataFrame(synthetic_stations_anon)
 print(synthetic_stations_df.head())
 
 synthetic_stations_df.to_csv(
-    path.sim_param_dir / "synthetic_station_noise_parameters.csv",
+    paths.sim_param_dir / "synthetic_station_noise_parameters.csv",
     index=False
 )
 
 synthetic_stations_anon_df.to_csv(
-    path.sim_param_dir / "synthetic_station_noise_anon_parameters.csv",
+    paths.sim_param_dir / "synthetic_station_noise_anon_parameters.csv",
     index=False
 )
 

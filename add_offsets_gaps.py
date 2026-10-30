@@ -15,64 +15,142 @@ from functions import num_offsets, offset_dist, size_of_gaps, num_of_gaps, sampl
 sites = sorted({file.stem[:4] for file in paths.ts_noise_vel_sea_dir.glob("*.csv")})
 #print(sites)
 
+all_offsets = []
+all_gaps = []
+
+offset_dist_file = paths.off_sum_dir/"offset_distributions.json"
+
 for site in sites:
-    offset_file_name = f"{site}_offsets"
-    offset_file = paths.sim_offset_dir/offset_file_name
 
-    timeseries_file_name= f"{site}_NEU.csv"
-    timeseries_file = paths.ts_noise_vel_sea_dir/timeseries_file_name
+    ts_file = paths.ts_noise_vel_sea_dir / f"{site}_NEU_no_off_gap.csv"
+    ts = pd.read_csv(ts_file)
 
-    df = offset_dist(num_offsets(), site)
-    num_offsets_site = len(df)
-    offset_times=[]
-    #add another column with a random time for each offsets
-    for n in range(num_offsets_site):
-        offset_time = random.randint(51544,58118)
-        offset_times.append(offset_time)
-        n +=1
-    df['Offset_Time'] = offset_times
+    offsets = offset_dist(
+        num_offsets(offset_dist_file),
+        site,
+        offset_dist_file
+    )
 
-    df.to_csv(offset_file,index=False)
+    total_offsets = len(offsets)
 
-    for j in range(num_offsets_site):
-        time = df["Offset_Time"][j]
-        north = df["Offset_N"][j]
-        east = df["Offset_E"][j]
-        up = df["Offset_U"][j]
+    offset_times = [
+        random.randint(51544, 58118)
+        for _ in range(total_offsets)
+    ]
 
-        ts = pd.read_csv(f"{timeseries_file}")
+    offsets["Offset_Time"] = offset_times
 
-        ts.loc[ts["MJD"] >= time, "North"] += north
-        ts.loc[ts["MJD"] >= time, "East"] += east
-        ts.loc[ts["MJD"] >= time, "Up"] += up
-    ts.to_csv(f"{paths.ts_offsets_dir}/{timeseries_file_name}", index=False)
+    for j, row in offsets.iterrows():
+
+        all_offsets.append({
+            "Site": site,
+            "Offset_Count": j + 1,
+            "Total_Offsets": total_offsets,
+            "Offset_Time": row["Offset_Time"],
+            "Offset_E": row["Offset_E"],
+            "Offset_N": row["Offset_N"],
+            "Offset_U": row["Offset_U"]
+        })
+
+        ts.loc[ts["MJD"] >= row["Offset_Time"],"East"] += row["Offset_E"]
+        ts.loc[ts["MJD"] >= row["Offset_Time"],"North"] += row["Offset_N"]
+        ts.loc[ts["MJD"] >= row["Offset_Time"],"Up"] += row["Offset_U"]
+
+    ts.to_csv(
+        paths.ts_offsets_dir / f"{site}_NEU_offsets.csv",
+        index=False
+    )
+
+pd.DataFrame(all_offsets).to_csv(
+    paths.sim_sum_dir / "all_offsets.csv",
+    index=False
+)
 
 ###gaps
 
-gap_count_df = pd.read_csv(paths.sim_sum_dir/"gap_counts.csv")
-gap_df = pd.read_csv(paths.sim_sum_dir/"gap_lengths.csv")
-segment_df = pd.read_csv(paths.sim_sum_dir/"segment_lengths.csv")
 
-for file in paths.sim_offset_dir.glob("*.csv"):
+gaps_dist_file = paths.gap_sum_dir/"gaps_distributions.json"
+
+
+for file in paths.ts_offsets_dir.glob("*_NEU_offsets.csv"):
+
     site = file.stem[:4]
     print(f"Processing {site}")
-    gap_df = gap_locations(size_of_gaps(num_of_gaps()))
-
 
     ts = pd.read_csv(file)
 
+    gaps = gap_locations(size_of_gaps(num_of_gaps(gaps_dist_file), gaps_dist_file), gaps_dist_file)
+
+    total_gaps = len(gaps)
+
     mask = np.ones(len(ts), dtype=bool)
 
-    for _, gap in gap_df.iterrows():
+    for j, gap in gaps.iterrows():
+
+        gap_length = (gap["Gap_End"]- gap["Gap_Start"]+ 1)
+
+        all_gaps.append({
+            "Site": site,
+            "Gap_Count": j + 1,
+            "Total_Gaps": total_gaps,
+            "Gap_Start": gap["Gap_Start"],
+            "Gap_End": gap["Gap_End"],
+            "Gap_Length": gap_length
+        })
 
         mask &= ~(
-            (ts["MJD"] >= gap["Gap_Start"]) &
+            (ts["MJD"] >= gap["Gap_Start"])
+            &
             (ts["MJD"] <= gap["Gap_End"])
         )
 
     ts = ts[mask]
-    outfile = paths.sim_ts_dir / file.name
 
-    ts.to_csv(outfile, index=False)
+    ts.to_csv(
+        paths.final_ts_dir / f"{site}_NEU.csv",
+        index=False
+    )
 
-    print(f"Wrote {outfile}")
+pd.DataFrame(all_gaps).to_csv(
+    paths.sim_sum_dir / "all_gaps.csv",
+    index=False
+)
+
+#all offsets all_gaps
+offsets_df = pd.DataFrame(all_offsets)
+
+gaps_df = pd.DataFrame(all_gaps)
+
+offsets_df["Gap_Start"] = np.nan
+offsets_df["Gap_End"] = np.nan
+
+for i, offset in offsets_df.iterrows():
+
+    site = offset["Site"]
+    offset_time = offset["Offset_Time"]
+
+    site_gaps = gaps_df[
+        gaps_df["Site"] == site
+    ]
+
+    match = site_gaps[
+        (site_gaps["Gap_Start"] <= offset_time)
+        &
+        (offset_time <= site_gaps["Gap_End"])
+    ]
+
+    if len(match) > 0:
+
+        offsets_df.loc[i, "Gap_Start"] = (
+            match.iloc[0]["Gap_Start"]
+        )
+
+        offsets_df.loc[i, "Gap_End"] = (
+            match.iloc[0]["Gap_End"]
+        )
+
+
+offsets_df.to_csv(
+    paths.answ_dir / "answer_key.csv",
+    index=False
+)

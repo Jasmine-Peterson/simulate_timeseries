@@ -34,9 +34,13 @@ sim_sum_dir = sim_dir/"simulated_summaries"
 PSD_real_dir = fig_dir/"real_site_combined_spectral_plots"
 best_noise_fig_dir= fig_dir/"best_noise_model_for_site_plot"
 dist_fig_dir = fig_dir/"distribution_figures"
+ts_fig_dir = fig_dir/"timeseries_figures"
+
+real_noise_dir = fig_dir/"real_noise_figure"
 
 hector_run_dir = data_analysis_dir/"hector_runs"
 master_obs_dir = data_analysis_dir/"master_obs_files"
+best_noise_dir = data_analysis_dir/"best_noise_model_sites"
 
 param_sum_dir = sum_dir/"site_parameter_summaries"
 gap_sum_dir = sum_dir/"gap_summaries"
@@ -57,6 +61,7 @@ tvs_sa_dir = tvs_sims_dir/"time_varying_seasonals_semiannual"
 
 ts_noise_vel_sea_dir = sim_ts_dir/"timeseries_with_noise_trend_seasonals"
 ts_offsets_dir = sim_ts_dir/"timeseries_with_offsets"
+final_ts_dir = sim_ts_dir/"final_dataset"
 
 
 
@@ -86,9 +91,13 @@ ALL_DIRS = [
     PSD_real_dir,
     best_noise_fig_dir,
     dist_fig_dir,
+    ts_fig_dir,
+
+    real_noise_dir,
 
     hector_run_dir,
     master_obs_dir,
+    best_noise_dir,
 
     param_sum_dir,
     gap_sum_dir,
@@ -108,7 +117,8 @@ ALL_DIRS = [
     tvs_sa_dir,
 
     ts_noise_vel_sea_dir,
-    ts_offsets_dir
+    ts_offsets_dir,
+    final_ts_dir
 
 ]
 

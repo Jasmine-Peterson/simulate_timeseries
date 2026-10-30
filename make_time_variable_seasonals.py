@@ -154,7 +154,7 @@ for site_name, data in site_data.items():
     })
 
     out_df.to_csv(
-        paths.tsv_done_dir / f"{site_name}_TVS.csv",
+        paths.tvs_done_dir / f"{site_name}_TVS.csv",
         index=False
     )
 

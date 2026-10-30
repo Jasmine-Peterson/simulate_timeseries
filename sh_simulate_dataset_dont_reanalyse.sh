@@ -46,7 +46,7 @@ python3  "${master_dir}/make_time_var_seas_params.py"
 
 #make tvs seasonals
 echo "---------- Make time varying seasonals ----------"
-python3 "${master_dir}/make_time_variable_sesonals.py" 
+python3 "${master_dir}/make_time_variable_seasonals.py" 
 
 #add tvs seasonals to simulated nosie
 echo "---------- Add time varying seasonals to simulated noise----------"

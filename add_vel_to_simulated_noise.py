@@ -51,6 +51,11 @@ for site_file in sorted(paths.tvs_noise_dir.glob("*.csv")):
     new_east  = east  + east_trend 
     new_up    = up    + up_trend  
 
+    # remove initial value
+    new_north = new_north - new_north.iloc[0]
+    new_east  = new_east  - new_east.iloc[0]
+    new_up    = new_up    - new_up.iloc[0]
+
     out_df = pd.DataFrame({
         "MJD": time,
         "North": new_north,

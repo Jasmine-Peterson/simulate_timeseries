@@ -1,4 +1,4 @@
-SimulationDir              /home/jasminep/working/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS18_Up/simulated_files/
+SimulationDir              /working/jasminep/simulate_timeseries/simulated_data/simulated_noise/hector_runs/FS18_Up/simulated_files/
 SimulationLabel         FS18_Up
 NumberOfSimulations            1
 NumberOfPoints           9132

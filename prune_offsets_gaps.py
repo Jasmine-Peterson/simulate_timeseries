@@ -565,8 +565,8 @@ all_offset_distributions = {
     "num_offsets": clean_dist(num_dist)
 }
 
-with open("offset_distributions.json", "w") as f:
-    json.dump(paths.off_sum_dir/all_offset_distributions, f, indent=4, default=str)
+with open(paths.off_sum_dir/"offset_distributions.json", "w") as f:
+    json.dump(all_offset_distributions, f, indent=4, default=str)
 
 
 all_gap_distributions ={

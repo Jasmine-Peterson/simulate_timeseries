@@ -64,3 +64,4 @@ for site in sites:
     combined.to_csv(outfile, index=False)
 
     print(f"Created {outfile}")
+
