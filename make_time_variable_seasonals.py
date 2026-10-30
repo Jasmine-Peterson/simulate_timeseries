@@ -49,7 +49,7 @@ def run_ctl_file(name, harmonic, run_dir):
     check=True
     )
 
-
+site_data = {}
 
 for i in range(num_files):
     name = tvs_params_df["Site"][i]
@@ -66,6 +66,10 @@ for i in range(num_files):
 sites = tvs_params_df["Site"]
 
 for site in sites:
+
+    site_name, direction = site.split("_")
+
+    row = tvs_params_df.loc[tvs_params_df["Site"] == site].iloc[0]
 
     annual_file_dir = paths.tvs_a_dir/site
     semi_annual_file_dir = paths.tvs_sa_dir/site
@@ -103,22 +107,59 @@ for site in sites:
     )
     sa_tvs_noise = sa_mom_df.iloc[:,1]
 
-    #annual cos
-    A = tvs_params_df["A_annual"].iloc[site]
-    #annual sin
-    B = tvs_params_df["B_annual"].iloc[site]
-    #semi annual cos
-    C = tvs_params_df["A_semiannual"].iloc[site]
-    #semi annual sin
-    D = tvs_params_df["B_semiannual"].iloc[site]
-
-    print(A,B,C,D)
+    t  = a_mom_df.iloc[:,0]
 
 
 
+    A = row["A_annual"]
+    B = row["B_annual"]
+    C = row["A_semiannual"]
+    D = row["B_semiannual"]
+
+    a_sigma = row["sigma_annual"]
+    sa_sigma = row["sigma_semiannual"]
+
+    a_unit = a_tvs_noise.values
+    sa_unit = sa_tvs_noise.values
 
 
+    a_varying = a_sigma*a_unit
 
+    a_constant = A * np.cos(OMEGA["annual"] * (t - t[0])) +B * np.sin(OMEGA["annual"]  * (t - t[0]))
 
+    sa_varying = sa_sigma*sa_unit
+    
+    sa_constant = C * np.cos(OMEGA["semiannual"]  * (t - t[0])) + D* np.sin(OMEGA["semiannual"] * (t - t[0]))
+                   
+    annual = a_varying + a_constant
+
+    semiannual = sa_varying + sa_constant
+
+    time_variable_seasonals = annual + semiannual
+
+    if site_name not in site_data:
+        site_data[site_name] = {
+            "MJD": t
+        }
+
+    site_data[site_name][direction] = time_variable_seasonals
+
+for site_name, data in site_data.items():
+
+    out_df = pd.DataFrame({
+        "MJD": data["MJD"],
+        "E": data["E"],
+        "N": data["N"],
+        "U": data["U"]
+    })
+
+    out_df.to_csv(
+        paths.tsv_done_dir / f"{site_name}_TVS.csv",
+        index=False
+    )
+
+    print(
+        f"Saved {site_name}_TVS.csv"
+    )
 
 

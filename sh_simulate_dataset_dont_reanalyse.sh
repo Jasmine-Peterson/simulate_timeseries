@@ -40,15 +40,21 @@ echo "----------simulating noise----------"
 echo "----------Combine the .mom files into a csv----------"
 python3 "${master_dir}/combine_direction_files_for_sim_noise.py" 
 
-#add tvs seasonals
-echo "---------- Add time varying seasonals to noise simulated noise ----------"
+#get tvs seasonal params
+echo "---------- gte time varying seasonal parameters ----------"
 python3  "${master_dir}/make_time_var_seas_params.py"
+
+#make tvs seasonals
+echo "---------- Make time varying seasonals ----------"
 python3 "${master_dir}/make_time_variable_sesonals.py" 
+
+#add tvs seasonals to simulated nosie
+echo "---------- Add time varying seasonals to simulated noise----------"
+python3 "${master_dir}/add_variable_sesonals.py" 
 
 #add velocity 
 echo "---------- Add velocities noise simulated noise ----------"
-python3 "${master_dir}/add_vel_sea_to_simulated_noise.py" 
-
+python3 "${master_dir}/add_vel_to_simulated_noise.py" 
 
 #add offsets and gaps
 python3 "${master_dir}/add_offsets_gaps.py"

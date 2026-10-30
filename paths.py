@@ -25,7 +25,6 @@ off_gap_dir = data_dir/"offsets_and_gaps"
 
 sim_param_dir = sim_dir/"simulated_parameters"
 sim_noise_dir = sim_dir/"simulated_noise"
-sim_vel_dir = sim_dir/"simulated_velocity"
 sim_seas_dir = sim_dir/"simulated_varying_seasonals"
 sim_offset_dir = sim_dir/"simulated_offsets"
 sim_gaps_dir = sim_dir/"simulated_gaps"
@@ -43,17 +42,18 @@ param_sum_dir = sum_dir/"site_parameter_summaries"
 gap_sum_dir = sum_dir/"gap_summaries"
 off_sum_dir = sum_dir/"offset_summaries"
 
-bad_modfit_dir = off_gap_dir/"modfit_files"
-bad_tenv3_dir = off_gap_dir/"tenv3_files"
+bad_modfit_dir = off_gap_dir/"bad_modfit_files"
+bad_tenv3_dir = off_gap_dir/"bad_tenv3_files"
 
 sim_hector_run = sim_noise_dir/"hector_runs"
 sim_noise_csv = sim_noise_dir/"simulated_noise_csv"
 
-tsv_sims_dir = sim_seas_dir/"time_varying_seasonals_simulating"
-tsv_done_dir = sim_seas_dir/"time_varying_seasonals_complete"
+tvs_sims_dir = sim_seas_dir/"time_varying_seasonals_simulating"
+tvs_done_dir = sim_seas_dir/"time_varying_seasonals_complete"
+tvs_noise_dir = sim_seas_dir/"time_varying_seasonals_noise_added"
 
-tvs_a_dir = tsv_sims_dir /"time_varying_seasonals_annual"
-tvs_sa_dir = tsv_sims_dir/"time_varying_seasonals_semiannual"
+tvs_a_dir = tvs_sims_dir /"time_varying_seasonals_annual"
+tvs_sa_dir = tvs_sims_dir/"time_varying_seasonals_semiannual"
 
 ts_noise_vel_sea_dir = sim_ts_dir/"timeseries_with_noise_trend_seasonals"
 ts_offsets_dir = sim_ts_dir/"timeseries_with_offsets"
@@ -78,7 +78,6 @@ ALL_DIRS = [
     sim_param_dir,
     sim_noise_dir,
     sim_seas_dir,
-    sim_vel_dir,
     sim_offset_dir,
     sim_gaps_dir,
     sim_ts_dir,
@@ -101,8 +100,10 @@ ALL_DIRS = [
     sim_hector_run,
     sim_noise_csv,
 
-    tsv_sims_dir,
-    tsv_done_dir ,
+    tvs_sims_dir,
+    tvs_done_dir,
+    tvs_noise_dir,
+
     tvs_a_dir,
     tvs_sa_dir,
 

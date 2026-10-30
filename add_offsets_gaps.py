@@ -4,17 +4,12 @@ import paths as paths
 import pathlib as pl
 import pandas as pd
 import random
-import os
-import requests
 import numpy as np
 import matplotlib.pyplot as plt
 import pathlib as pl
-import re
-from datetime import datetime
 from distfit import distfit
 from scipy import stats
 from functions import num_offsets, offset_dist, size_of_gaps, num_of_gaps, sample_segment, gap_locations
-
 
 
 sites = sorted({file.stem[:4] for file in paths.ts_noise_vel_sea_dir.glob("*.csv")})
