@@ -140,7 +140,7 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
 
         expected_obs = mjd.iloc[-1] - mjd.iloc[0] + 1
 
-        completeness = num_obs / expected_obs
+        completeness = num_obs / expected_obs *100
 
     # STORE
 
