@@ -248,7 +248,7 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
 
 offset_df = pd.DataFrame(step_rows)
 
-offset_df.to_csv("global_offsets.csv", index=False)
+offset_df.to_csv(paths.off_gap_dir / "global_offsets.csv", index=False)
 
 #number of steps per site
 step_count_df = (
@@ -259,7 +259,7 @@ step_count_df = (
 )
 
 step_count_df.to_csv(
-    "step_counts_by_site.csv",
+    paths.off_gap_dir / "step_counts_by_site.csv",
     index=False
 )
 
