@@ -50,7 +50,7 @@ python3 "${master_dir}/make_time_variable_seasonals.py"
 
 #add tvs seasonals to simulated nosie
 echo "---------- Add time varying seasonals to simulated noise----------"
-python3 "${master_dir}/add_variable_sesonals.py" 
+python3 "${master_dir}/add_variable_seasonals.py" 
 
 #add velocity 
 echo "---------- Add velocities noise simulated noise ----------"
