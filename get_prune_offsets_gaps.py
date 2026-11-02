@@ -65,6 +65,7 @@ for site in site_list:
 ##########prune data
 
 
+
 #for each modfit file, get steps and output as csv
 step_rows = []
 vel_rows = []
@@ -103,7 +104,7 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
 
 offset_df = pd.DataFrame(step_rows)
 
-offset_df.to_csv(paths.off_gap_dir / "global_offsets.csv", index=False)
+offset_df.to_csv(paths.off_gap_dir/"global_offsets.csv", index=False)
 
 velocity_df =pd.DataFrame(vel_rows)
 
@@ -114,6 +115,8 @@ threshold_velocity = 100      # mm/yr
 threshold_offset = 100        # mm
 threshold_num_offsets = 20
 threshold_completenes = 70        # % that must be data
+threshold_num_gaps = 500
+threshold_gap_size = 2737 # days this is ~7.5 years,anything longer is more than 30% of my 25year data
 
 records = []
 
@@ -180,6 +183,16 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
 
         completeness = num_obs / expected_obs *100
 
+        #threshold = 1  # days
+
+       # gaps = mjd.diff()
+       # big_gaps = gaps[gaps > threshold]
+
+       # number_of_gaps = len(big_gaps)
+
+        #gap_lengths = big_gaps.values.max()
+
+
     # STORE
 
     records.append({
@@ -194,7 +207,9 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
         "Vel_N": vel_n,
         "Vel_U": vel_u,
 
-        "Completeness": completeness
+        "Completeness": completeness,
+       # "Num_gaps": number_of_gaps,
+        #"Max_gap_size": gap_lengths
     })
 
 site_summary_df = pd.DataFrame(records)
@@ -211,9 +226,13 @@ excluded_df = site_summary_df[
     |
     (site_summary_df["Vel_E"].abs() > threshold_velocity)
     |
-    (site_summary_df["Vel_N"].abs() > threshold_velocity)
+    (site_summary_df["Vel_N"].abs() < threshold_velocity)
     |
     (site_summary_df["Completeness"] > threshold_completenes)
+    #|
+    #(site_summary_df["Num_gaps"] > threshold_num_gaps)
+    #|
+    #(site_summary_df["Max_gap_size"] > threshold_gap_size)
 ].copy()
 
 excluded_df.to_csv(
@@ -221,7 +240,7 @@ excluded_df.to_csv(
     index=False
 )
 
-#yeet the bad sites
+#yeet the sbad sites
 sites_to_move = excluded_df["Site"].unique()
 
 print(f"Removing {len(sites_to_move)} sites")
@@ -239,18 +258,18 @@ for i, site in enumerate(sites_to_move, start=1):
     if modfit_file.exists():
 
         modfit_file.rename(
-            paths.bad_modfit / modfit_file.name
+            paths.bad_modfit_dir / modfit_file.name
         )
 
     if tenv3_file.exists():
 
         tenv3_file.rename(
-            paths.bad_tenv3 / tenv3_file.name
+            paths.bad_tenv3_dir/ tenv3_file.name
         )
 
 print(
     f"Moved {len(sites_to_move)} sites "
-    f"to bad_modfit and bad_tenv3."
+    f"to bad_modfit_dir and bad_tenv3."
 )
 
 n_good = len(list(paths.modfit_dir.glob("*.modfit")))
@@ -603,8 +622,8 @@ all_offset_distributions = {
     "num_offsets": clean_dist(num_dist)
 }
 
-with open("offset_distributions.json", "w") as f:
-    json.dump(paths.off_sum_dir/all_offset_distributions, f, indent=4, default=str)
+with open(paths.off_sum_dir/"offset_distributions.json", "w") as f:
+    json.dump(all_offset_distributions, f, indent=4, default=str)
 
 
 all_gap_distributions ={

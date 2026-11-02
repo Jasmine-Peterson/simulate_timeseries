@@ -76,6 +76,8 @@ threshold_velocity = 100      # mm/yr
 threshold_offset = 100        # mm
 threshold_num_offsets = 20
 threshold_completenes = 70        # % that must be data
+#threshold_num_gaps = 500
+#threshold_gap_size = 2737 # days this is ~7.5 years,anything longer is more than 30% of my 25year data
 
 records = []
 
@@ -142,6 +144,16 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
 
         completeness = num_obs / expected_obs *100
 
+        #threshold = 1  # days
+
+       # gaps = mjd.diff()
+       # big_gaps = gaps[gaps > threshold]
+
+       # number_of_gaps = len(big_gaps)
+
+        #gap_lengths = big_gaps.values.max()
+
+
     # STORE
 
     records.append({
@@ -156,7 +168,9 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
         "Vel_N": vel_n,
         "Vel_U": vel_u,
 
-        "Completeness": completeness
+        "Completeness": completeness,
+       # "Num_gaps": number_of_gaps,
+        #"Max_gap_size": gap_lengths
     })
 
 site_summary_df = pd.DataFrame(records)
@@ -175,7 +189,11 @@ excluded_df = site_summary_df[
     |
     (site_summary_df["Vel_N"].abs() > threshold_velocity)
     |
-    (site_summary_df["Completeness"] > threshold_completenes)
+    (site_summary_df["Completeness"] < threshold_completenes)
+    #|
+    #(site_summary_df["Num_gaps"] > threshold_num_gaps)
+    #|
+    #(site_summary_df["Max_gap_size"] > threshold_gap_size)
 ].copy()
 
 excluded_df.to_csv(

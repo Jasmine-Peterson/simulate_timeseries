@@ -158,14 +158,15 @@ def num_offsets(dist_file):
     num_dist = dists["num_offsets"]
 
     #parameters
-    shape = num_dist['arg'][0]
+    shape1 = num_dist['arg'][0]
+    shape2 = num_dist['arg'][1]
     loc = num_dist['loc']
     scale =num_dist['scale']
 
     # get scipy distribution object from stored name
     dist = getattr(stats, num_dist["name"])
 
-    num_steps = int(np.round(dist.rvs(shape, loc=loc, scale=scale)))
+    num_steps = int(np.round(dist.rvs(shape1, shape2, loc=loc, scale=scale)))
     return num_steps
 
 
@@ -219,7 +220,7 @@ def num_of_gaps(dist_file):
     num_gaps = dists["num_gaps"]
 
     #parameters
-    shape = num_gaps['arg'][0]
+    shape= num_gaps['arg'][0]
     loc = num_gaps['loc']
     scale =num_gaps['scale']
 
