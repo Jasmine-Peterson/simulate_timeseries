@@ -276,7 +276,7 @@ def gap_locations(sizes_of_gaps, dist_file):
     num_of_gaps = len(sizes_of_gaps)
 
     START_MJD = 51544
-    END_MJD = 58118
+    END_MJD =  60675
 
     current_time = START_MJD
 

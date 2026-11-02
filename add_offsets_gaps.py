@@ -81,6 +81,26 @@ for file in paths.ts_offsets_dir.glob("*_NEU_offsets.csv"):
 
     gaps = gap_locations(size_of_gaps(num_of_gaps(gaps_dist_file), gaps_dist_file), gaps_dist_file)
 
+    START_MJD = 51544
+    END_MJD = 60675
+
+    total_days = END_MJD - START_MJD + 1
+    max_allowed_missing_days = 0.3 * total_days
+    total_gaps = []
+
+    for j, gap in gaps.iterrows():
+        gap_length = (gap["Gap_End"]- gap["Gap_Start"]+ 1)
+        total_gaps.append(gap_length)
+    total_missing_days = sum(total_gaps)
+
+    while total_missing_days > max_allowed_missing_days:
+        gaps = gap_locations(size_of_gaps(num_of_gaps(gaps_dist_file), gaps_dist_file), gaps_dist_file)
+        total_gaps = []
+        for j, gap in gaps.iterrows():
+            gap_length = (gap["Gap_End"]- gap["Gap_Start"]+ 1)
+            total_gaps.append(gap_length)
+        total_missing_days = sum(total_gaps)
+
     total_gaps = len(gaps)
 
     mask = np.ones(len(ts), dtype=bool)
