@@ -41,7 +41,7 @@ data_analysis_dir="${master_dir}/real_data/data_analysis"
 master_obs_dir="${data_analysis_dir}/master_obs_files"
 master_hector_dir="${data_analysis_dir}/hector_runs"
 
-noise_summary_dir="${master_dir}/real_data/summaries/noise_summaries"
+noise_summary_dir="${master_dir}/real_data/summaries/site_parameter_summaries"
 
 
 DATAFILE_BASE="$1"  #this is the 1st entry after ./sh... the file basename

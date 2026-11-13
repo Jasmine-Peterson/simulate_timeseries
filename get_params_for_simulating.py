@@ -142,6 +142,9 @@ for summary_file in paths.param_sum_dir.glob("*.csv"):
 
     mom_dir = run_dir/"mom_files"
     fig_dir = run_dir / "figures"
+    print(run_dir)
+    print(fig_dir)
+    print(fig_dir.exists())
     #copy mom file for chosen noise to best_noise_dir
     good_file = mom_dir/f"{basename}_{chosen_noise}.mom"
 
@@ -150,9 +153,9 @@ for summary_file in paths.param_sum_dir.glob("*.csv"):
     
 
     #copy the figures to the global_best_figures directory
-    for fig_file in fig_dir.glob("*.png"):
-        new_fig_file = paths.best_noise_fig_dir / f"{basename}_{chosen_noise}_triple_plot.png"
-        shutil.copy(fig_file, new_fig_file)
+    fig_file = f"{fig_dir / basename}_{chosen_noise}_triple_plot.png"
+    new_fig_file = paths.best_noise_fig_dir / f"{basename}_{chosen_noise}_triple_plot.png"
+    shutil.copy(fig_file, new_fig_file)
 
 
     estimatetrend_json_file = run_dir / "estimatetrend.json"

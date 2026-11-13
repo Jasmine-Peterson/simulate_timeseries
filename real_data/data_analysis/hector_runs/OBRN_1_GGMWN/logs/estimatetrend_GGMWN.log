@@ -68,4 +68,4 @@ sin  182.625 : 0.375924 +/- 0.070759 mm
 amp  182.625 : 0.874379 +/- 0.070579 mm
 pha  182.625 : 25.598845 +/- 4.623762 degrees
 --> ./mom_files/OBRN_1_GGMWN.mom
-Total computing time: 11.00000 sec
+Total computing time: 19.00000 sec
