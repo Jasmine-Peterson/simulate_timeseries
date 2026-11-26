@@ -142,11 +142,14 @@ def get_vels(modfit_file):
 
 def clean_dist(dist):
     return {
-        "name": dist["name"],
-        "score": float(dist["score"]),
-        "loc": float(dist["loc"]),
-        "scale": float(dist["scale"]),
-        "arg": list(dist["arg"])
+        "name": dist.get("name", np.nan),
+        "score": float(dist.get("score", np.nan)),
+        "loc": float(dist.get("loc", np.nan)),
+        "scale": float(dist.get("scale", np.nan)),
+        "arg": list(dist.get("arg", [np.nan])),
+        "n": float(dist.get("n", np.nan)),
+        "p" : float(dist.get("p", np.nan)),
+
     }
 
 

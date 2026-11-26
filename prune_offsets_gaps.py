@@ -256,11 +256,11 @@ for modfit_file in paths.modfit_dir.glob("*.modfit"):
             "Site": site,
             "Date": step["Date"],
             "MJD": step["MJD"],
-            "step_E": step["step_E"],
+            "offset_E": step["offset_E"],
             "sigma_E": step["sigma_E"],
-            "step_N": step["step_N"],
+            "offset_N": step["offset_N"],
             "sigma_N": step["sigma_N"],
-            "step_U": step["step_U"],
+            "offset_U": step["offset_U"],
             "sigma_U": step["sigma_U"],
         })
 
@@ -268,16 +268,16 @@ offset_df = pd.DataFrame(step_rows)
 
 offset_df.to_csv(paths.off_gap_dir / "global_offsets.csv", index=False)
 
-#number of steps per site
+#number of offsets per site
 step_count_df = (
     offset_df
     .groupby("Site")
     .size()
-    .reset_index(name="n_steps")
+    .reset_index(name="n_offsets")
 )
 
 step_count_df.to_csv(
-    paths.off_gap_dir / "step_counts_by_site.csv",
+    paths.off_gap_dir / "offset_counts_by_site.csv",
     index=False
 )
 
@@ -391,10 +391,10 @@ segment_df.to_csv(
 
 
 #### summaries
-print(offset_df["step_E"].abs().describe())
-print(offset_df["step_N"].abs().describe())
-print(offset_df["step_U"].abs().describe())
-print(step_count_df["n_steps"].describe())
+print(offset_df["offset_E"].abs().describe())
+print(offset_df["offset_N"].abs().describe())
+print(offset_df["offset_U"].abs().describe())
+print(step_count_df["n_offsets"].describe())
 
 print("\nGap lengths")
 print(gap_df["Gap_days"].describe())
@@ -412,10 +412,10 @@ print(segment_df["Segment_days"].describe())
 plt.figure(figsize=(10,6))
 
 plt.hist(
-    step_count_df["n_steps"],
+    step_count_df["n_offsets"],
     bins=range(
         0,
-        step_count_df["n_steps"].max() + 2
+        step_count_df["n_offsets"].max() + 2
     )
 )
 
@@ -429,9 +429,9 @@ plt.savefig(paths.dist_fig_dir/"Offsets_per_site_hist.png")
 
 #all offsets histogram (not needed, but intersting)
 all_steps = pd.concat([
-    offset_df["step_E"].abs(),
-    offset_df["step_N"].abs(),
-    offset_df["step_U"].abs()
+    offset_df["offset_E"].abs(),
+    offset_df["offset_N"].abs(),
+    offset_df["offset_U"].abs()
 ])
 
 print(
@@ -456,9 +456,9 @@ fig, axes = plt.subplots(1,3, figsize=(15,5))
 
 for ax, col in zip(
     axes,
-    ["step_E","step_N","step_U"]
+    ["offset_E","offset_N","offset_U"]
 ):
-    ax.hist(offset_df[col], bins=100)
+    ax.hist(np.abs(offset_df[col], bins=100))
     ax.set_title(col)
     ax.set_yscale("log")
     #ax.set_xscale("log")
@@ -514,10 +514,12 @@ plt.savefig(
 )
 
 
-#######dists
+#######dists########################################################################################
+#recalc using signiifcant offsets 
+sig_offset_df = pd.read_csv(paths.off_gap_dir/"global_significant_offsets.csv")
 
 #offset sizes EAST
-EAST_offsets = np.abs(offset_df["step_E"].dropna().values)
+EAST_offsets = np.abs(sig_offset_df["step_E"].dropna().values)
 
 # fit distributions
 dist_E = distfit()
@@ -526,7 +528,7 @@ E_dist = dist_E.model
 print(E_dist)
 
 #offset sizes NORTH
-NORTH_offsets = np.abs(offset_df["step_N"].dropna().values)
+NORTH_offsets = np.abs(sig_offset_df["step_N"].dropna().values)
 
 # fit distributions
 dist_N = distfit()
@@ -535,7 +537,7 @@ N_dist = dist_N.model
 print(N_dist)
 
 #offset sizes UP
-UP_offsets = np.abs(offset_df["step_U"].dropna().values)
+UP_offsets = np.abs(sig_offset_df["step_U"].dropna().values)
 
 # fit distributions
 dist_U = distfit()
@@ -544,10 +546,10 @@ U_dist = dist_U.model
 print(U_dist)
 
 #number of offsets per site
-offset_num = step_count_df["n_steps"].dropna().values
+offset_num = step_count_df["n_offsets"].dropna().values
 
 # fit distributions
-dist_num = distfit()
+dist_num = distfit(method = 'discrete')
 results = dist_num.fit_transform(offset_num)
 num_dist = dist_num.model
 print(num_dist)
@@ -555,7 +557,7 @@ print(num_dist)
 
 num_gaps = gap_count_df["Num_gaps"].values
 
-dist_num_gaps = distfit()
+dist_num_gaps = distfit(method = 'discrete')
 results = dist_num_gaps.fit_transform(num_gaps)
 num_gaps_dist = dist_num_gaps.model
 print(num_gaps_dist)
