@@ -60,4 +60,4 @@ amp  182.625 : 0.980027 +/- 0.068876 mm
 pha  182.625 : 25.814257 +/- 4.017982 degrees
 offset at 60297.0000 :   -0.40 +/-  0.37 mm
 --> ./mom_files/TNTR_1_GGM.mom
-Total computing time: 6.00000 sec
+Total computing time: 5.00000 sec

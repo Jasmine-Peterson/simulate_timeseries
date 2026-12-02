@@ -65,4 +65,4 @@ offset at 54738.6000 :   -0.20 +/-  1.00 mm
 offset at 55827.1000 :  -10.40 +/-  0.93 mm
 offset at 57258.1000 :    1.77 +/-  0.95 mm
 --> ./mom_files/TOW2_2_GGM.mom
-Total computing time: 625.00000 sec
+Total computing time: 25.00000 sec

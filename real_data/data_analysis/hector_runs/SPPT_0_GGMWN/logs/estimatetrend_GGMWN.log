@@ -69,4 +69,4 @@ amp  182.625 : 0.317320 +/- 0.084447 mm
 pha  182.625 : -81.480577 +/- 16.875092 degrees
 offset at 58716.1000 :    0.49 +/-  0.48 mm
 --> ./mom_files/SPPT_0_GGMWN.mom
-Total computing time: 10.00000 sec
+Total computing time: 9.00000 sec

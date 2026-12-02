@@ -60,4 +60,4 @@ amp  182.625 : 0.978962 +/- 0.057779 mm
 pha  182.625 : 25.979038 +/- 3.367337 degrees
 offset at 56574.6000 :    1.65 +/-  0.30 mm
 --> ./mom_files/SCON_1_GGM.mom
-Total computing time: 5.00000 sec
+Total computing time: 4.00000 sec

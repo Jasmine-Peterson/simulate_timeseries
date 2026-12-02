@@ -36,7 +36,7 @@ mkdir -p "$master_obs_dir" "$master_hector_dir"
 python3 "${master_dir}/paths.py"
 
 #get real data
-python3 "${master_dir}/get_real_data_from_NGL_convert_mom.py"
+#python3 "${master_dir}/get_real_data_from_NGL_convert_mom.py"
 
 #run hector analysis for all noise_list for sites
     for file in ${master_obs_dir}/*.mom; do

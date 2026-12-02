@@ -73,4 +73,4 @@ offset at 55631.2000 :   -1.85 +/-  0.50 mm
 offset at 57468.2000 :    8.22 +/-  0.64 mm
 offset at 59953.2000 :   -0.55 +/-  0.51 mm
 --> ./mom_files/JAB2_1_PLWN.mom
-Total computing time: 19.00000 sec
+Total computing time: 17.00000 sec

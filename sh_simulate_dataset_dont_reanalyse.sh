@@ -41,7 +41,7 @@ echo "----------Combine the .mom files into a csv----------"
 python3 "${master_dir}/combine_direction_files_for_sim_noise.py" 
 
 #get tvs seasonal params
-echo "---------- gte time varying seasonal parameters ----------"
+echo "---------- get time varying seasonal parameters ----------"
 python3  "${master_dir}/make_time_var_seas_params.py"
 
 #make tvs seasonals

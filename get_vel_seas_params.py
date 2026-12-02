@@ -106,7 +106,7 @@ trend_2_params_df= pd.read_csv(f"{paths.param_dir}/velocity_2_params.csv")
 
 nrows = len(trend_0_params_df)
 synthetic_rows  =[]
-for j in range(50):
+for j in range(200):
 
     idx = np.random.choice(nrows)
 
@@ -121,7 +121,7 @@ for j in range(50):
         up_trend.add_prefix("U_")
     ])
     param_row = pd.concat([
-        pd.Series({"Synthetic_Site": f"FS{j+1:02d}"}),
+        pd.Series({"Synthetic_Site": f"T{j+1:03d}"}),
         param_row
     ])
 
@@ -144,7 +144,7 @@ seas_2_params_df= pd.read_csv(f"{paths.param_dir}/seasonals_2_params.csv")
 
 nrows = len(seas_0_params_df)
 synthetic_rows  =[]
-for j in range(50):
+for j in range(200):
 
     idx = np.random.choice(nrows)
 
@@ -159,7 +159,7 @@ for j in range(50):
         up_seas.add_prefix("U_")
     ])
     param_row = pd.concat([
-        pd.Series({"Synthetic_Site": f"FS{j+1:02d}"}),
+        pd.Series({"Synthetic_Site": f"T{j+1:03d}"}),
         param_row
     ])
 

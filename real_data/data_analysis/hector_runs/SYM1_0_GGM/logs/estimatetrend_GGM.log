@@ -59,4 +59,4 @@ sin  182.625 : -0.298671 +/- 0.065604 mm
 amp  182.625 : 0.336585 +/- 0.064846 mm
 pha  182.625 : -115.367752 +/- 11.513787 degrees
 --> ./mom_files/SYM1_0_GGM.mom
-Total computing time: 5.00000 sec
+Total computing time: 4.00000 sec

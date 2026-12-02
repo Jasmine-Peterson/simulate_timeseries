@@ -66,4 +66,4 @@ offset at 54810.7000 :    0.23 +/-  0.89 mm
 offset at 57713.7000 :   -5.11 +/-  0.87 mm
 offset at 59565.5000 :   -0.69 +/-  0.88 mm
 --> ./mom_files/HOB2_2_GGM.mom
-Total computing time: 35.00000 sec
+Total computing time: 34.00000 sec

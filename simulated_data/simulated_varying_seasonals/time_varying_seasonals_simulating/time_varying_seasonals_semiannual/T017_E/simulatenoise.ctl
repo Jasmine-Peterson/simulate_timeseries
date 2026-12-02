@@ -1,0 +1,10 @@
+SimulationDir              /working/jasminep/simulate_training_data/simulated_data/simulated_varying_seasonals/time_varying_seasonals_simulating/time_varying_seasonals_semiannual/T017_E/
+SimulationLabel         T017_E
+NumberOfSimulations            1
+NumberOfPoints           9132
+SamplingPeriod          2.0
+NoiseModels           VaryingAnnual
+phi_fixed            0.9999
+TimeNoiseStart           0
+PhysicalUnit              mm
+RepeatableNoise          no

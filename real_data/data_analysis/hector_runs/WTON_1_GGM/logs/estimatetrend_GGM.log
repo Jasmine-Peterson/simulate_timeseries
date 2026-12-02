@@ -60,4 +60,4 @@ amp  182.625 : 0.910145 +/- 0.076884 mm
 pha  182.625 : 27.898233 +/- 4.843722 degrees
 offset at 59373.6000 :   -0.66 +/-  0.42 mm
 --> ./mom_files/WTON_1_GGM.mom
-Total computing time: 11.00000 sec
+Total computing time: 4.00000 sec

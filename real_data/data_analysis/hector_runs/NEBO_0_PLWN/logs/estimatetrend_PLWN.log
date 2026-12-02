@@ -67,4 +67,4 @@ sin  182.625 : -0.216059 +/- 0.086974 mm
 amp  182.625 : 0.354709 +/- 0.086188 mm
 pha  182.625 : -139.085133 +/- 27.692948 degrees
 --> ./mom_files/NEBO_0_PLWN.mom
-Total computing time: 7.00000 sec
+Total computing time: 5.00000 sec

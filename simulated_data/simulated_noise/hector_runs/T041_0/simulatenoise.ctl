@@ -1,0 +1,11 @@
+SimulationDir              /working/jasminep/simulate_training_data/simulated_data/simulated_noise/hector_runs/T041_0/
+SimulationLabel         T041_0
+NumberOfSimulations            1
+NumberOfPoints           9132
+SamplingPeriod          1 
+NoiseModels           Powerlaw
+GGM_1mphi         6.9e-06
+TimeNoiseStart           1000
+PhysicalUnit              mm
+RepeatableNoise          yes
+RandomSeed          121

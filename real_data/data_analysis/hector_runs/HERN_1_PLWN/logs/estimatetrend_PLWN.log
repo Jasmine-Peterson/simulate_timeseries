@@ -67,4 +67,4 @@ sin  182.625 : 0.149475 +/- 0.086997 mm
 amp  182.625 : 0.811281 +/- 0.087249 mm
 pha  182.625 : 10.721468 +/- 6.150964 degrees
 --> ./mom_files/HERN_1_PLWN.mom
-Total computing time: 6.00000 sec
+Total computing time: 4.00000 sec

@@ -67,4 +67,4 @@ sin  182.625 : 0.377162 +/- 0.063952 mm
 amp  182.625 : 0.873477 +/- 0.063827 mm
 pha  182.625 : 25.696568 +/- 4.178915 degrees
 --> ./mom_files/OBRN_1_PLWN.mom
-Total computing time: 6.00000 sec
+Total computing time: 5.00000 sec

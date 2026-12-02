@@ -59,4 +59,4 @@ sin  182.625 : 0.477943 +/- 0.055274 mm
 amp  182.625 : 1.023792 +/- 0.055058 mm
 pha  182.625 : 27.903634 +/- 3.071706 degrees
 --> ./mom_files/BKNL_1_GGM.mom
-Total computing time: 7.00000 sec
+Total computing time: 5.00000 sec

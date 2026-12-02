@@ -70,4 +70,4 @@ pha  182.625 : 8.888520 +/- 28.443990 degrees
 offset at 57442.1000 :   -1.95 +/-  1.08 mm
 offset at 59543.5000 :   -0.26 +/-  1.06 mm
 --> ./mom_files/ESPA_2_PLWN.mom
-Total computing time: 84.00000 sec
+Total computing time: 12.00000 sec

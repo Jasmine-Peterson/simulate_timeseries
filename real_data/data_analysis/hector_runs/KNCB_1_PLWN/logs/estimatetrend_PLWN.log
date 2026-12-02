@@ -67,4 +67,4 @@ sin  182.625 : 0.308179 +/- 0.081136 mm
 amp  182.625 : 0.696569 +/- 0.080870 mm
 pha  182.625 : 26.525069 +/- 6.707565 degrees
 --> ./mom_files/KNCB_1_PLWN.mom
-Total computing time: 4.00000 sec
+Total computing time: 3.00000 sec

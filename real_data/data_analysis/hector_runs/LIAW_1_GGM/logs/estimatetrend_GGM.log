@@ -60,4 +60,4 @@ amp  182.625 : 0.750073 +/- 0.065143 mm
 pha  182.625 : 22.558934 +/- 4.981516 degrees
 offset at 58923.2000 :    0.76 +/-  0.43 mm
 --> ./mom_files/LIAW_1_GGM.mom
-Total computing time: 8.00000 sec
+Total computing time: 7.00000 sec

@@ -68,4 +68,4 @@ sin  182.625 : 0.282652 +/- 0.097592 mm
 amp  182.625 : 1.172460 +/- 0.098232 mm
 pha  182.625 : 14.036941 +/- 4.756606 degrees
 --> ./mom_files/NEBO_1_GGMWN.mom
-Total computing time: 29.00000 sec
+Total computing time: 13.00000 sec

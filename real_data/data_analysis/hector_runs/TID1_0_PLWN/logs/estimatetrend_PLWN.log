@@ -72,4 +72,4 @@ offset at 54950.7000 :    0.09 +/-  0.44 mm
 offset at 57471.2000 :   -0.16 +/-  0.47 mm
 offset at 57877.7000 :    0.82 +/-  0.47 mm
 --> ./mom_files/TID1_0_PLWN.mom
-Total computing time: 57.00000 sec
+Total computing time: 51.00000 sec

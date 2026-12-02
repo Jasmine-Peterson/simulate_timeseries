@@ -28,4 +28,4 @@ offset at 54810.7000 :    2.00 +/-  0.09 mm
 offset at 57713.7000 :    0.65 +/-  0.09 mm
 offset at 59565.5000 :    3.95 +/-  0.08 mm
 --> ./mom_files/HOB2_0_WN.mom
-Total computing time: 3.00000 sec
+Total computing time: 2.00000 sec

@@ -60,4 +60,4 @@ pha  182.625 : -84.818626 +/- 108.761009 degrees
 offset at 60143.1000 :   -0.27 +/-  0.42 mm
 offset at 60656.7000 :   -0.56 +/-  0.42 mm
 --> ./mom_files/LAKS_0_PL.mom
-Total computing time: 2.00000 sec
+Total computing time: 1.00000 sec

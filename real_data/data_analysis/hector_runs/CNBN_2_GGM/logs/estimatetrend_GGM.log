@@ -59,4 +59,4 @@ sin  182.625 : 0.014836 +/- 0.268902 mm
 amp  182.625 : 0.369924 +/- 0.191593 mm
 pha  182.625 : 6.027904 +/- 127.523200 degrees
 --> ./mom_files/CNBN_2_GGM.mom
-Total computing time: 5.00000 sec
+Total computing time: 4.00000 sec

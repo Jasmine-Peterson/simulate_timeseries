@@ -234,7 +234,7 @@ synthetic_stations_anon = []
 
 real_stations = list(station_lookup.keys())
 
-for i in range(50):
+for i in range(200):
 
     # Pick one real station and preserve all its ENU parameters
     real_station = np.random.choice(real_stations)
@@ -248,16 +248,16 @@ for i in range(50):
     up_noise = up_params["Noise_Type"]
 
     east_params_anon = east_params.to_dict()
-    east_params_anon["Site"] = f"FS{i+1:02d}_0"
+    east_params_anon["Site"] = f"T{i+1:03d}_0"
 
     north_params_anon = north_params.to_dict()
-    north_params_anon["Site"] = f"FS{i+1:02d}_1"
+    north_params_anon["Site"] = f"T{i+1:03d}_1"
 
     up_params_anon = up_params.to_dict()
-    up_params_anon["Site"] = f"FS{i+1:02d}_2"
+    up_params_anon["Site"] = f"T{i+1:03d}_2"
 
     synthetic_stations.append({
-        "Synthetic_Site": f"FS{i+1:02d}",
+        "Synthetic_Site": f"T{i+1:03d}",
 
         "Source_Station": real_station,
 
@@ -272,7 +272,7 @@ for i in range(50):
     })
 
     synthetic_stations_anon.append({
-        "Synthetic_Site": f"FS{i+1:02d}",
+        "Synthetic_Site": f"T{i+1:03d}",
 
         "East_Noise": east_noise,
         "East_Params": east_params_anon,

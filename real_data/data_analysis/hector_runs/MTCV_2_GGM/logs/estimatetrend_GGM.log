@@ -60,4 +60,4 @@ amp  182.625 : 0.451809 +/- 0.190609 mm
 pha  182.625 : 32.923974 +/- 39.162674 degrees
 offset at 57996.6000 :    0.23 +/-  1.18 mm
 --> ./mom_files/MTCV_2_GGM.mom
-Total computing time: 12.00000 sec
+Total computing time: 11.00000 sec

@@ -71,4 +71,4 @@ offset at 59886.3000 :    0.85 +/-  0.59 mm
 offset at 59953.2000 :    0.26 +/-  0.57 mm
 offset at 61266.4000 :    0.19 +/-  0.51 mm
 --> ./mom_files/DODA_0_GGMWN.mom
-Total computing time: 26.00000 sec
+Total computing time: 21.00000 sec

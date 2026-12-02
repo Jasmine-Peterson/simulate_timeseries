@@ -81,7 +81,7 @@ for site in sorted(groups):
     for direction in ["0", "1", "2"]:
 
         #find best noise
-        summary_file = paths.noise_sum_dir / f"{site}_{direction}_summary.csv"
+        summary_file = paths.param_sum_dir / f"{site}_{direction}_summary.csv"
 
         df = pd.read_csv(summary_file)
 

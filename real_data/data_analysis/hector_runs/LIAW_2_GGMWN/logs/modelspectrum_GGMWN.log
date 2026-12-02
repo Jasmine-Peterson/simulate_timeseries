@@ -11,4 +11,4 @@ White:
 1) Linear or 2) logarithmic scaling of frequency?: Enter freq0 and freq1: freq0 : 7.0488e-09
 freq1 : 5.787e-06
 --> modelspectrum.out
-ModelSpectrum took 0 s
+ModelSpectrum took 1 s

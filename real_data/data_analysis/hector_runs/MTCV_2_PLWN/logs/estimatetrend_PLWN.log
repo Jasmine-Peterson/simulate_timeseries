@@ -70,4 +70,4 @@ amp  182.625 : 0.451673 +/- 0.190473 mm
 pha  182.625 : 32.923454 +/- 39.129594 degrees
 offset at 57996.6000 :    0.24 +/-  1.17 mm
 --> ./mom_files/MTCV_2_PLWN.mom
-Total computing time: 26.00000 sec
+Total computing time: 24.00000 sec

@@ -67,4 +67,4 @@ sin  182.625 : 0.361579 +/- 0.077135 mm
 amp  182.625 : 1.115435 +/- 0.077038 mm
 pha  182.625 : 18.994019 +/- 3.940852 degrees
 --> ./mom_files/GRO3_1_PLWN.mom
-Total computing time: 9.00000 sec
+Total computing time: 4.00000 sec

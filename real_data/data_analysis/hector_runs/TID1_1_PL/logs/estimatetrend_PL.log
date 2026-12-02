@@ -63,4 +63,4 @@ offset at 54950.7000 :   -0.13 +/-  0.36 mm
 offset at 57471.2000 :    1.60 +/-  0.39 mm
 offset at 57877.7000 :    0.36 +/-  0.39 mm
 --> ./mom_files/TID1_1_PL.mom
-Total computing time: 22.00000 sec
+Total computing time: 20.00000 sec

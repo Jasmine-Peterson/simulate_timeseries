@@ -69,4 +69,4 @@ pha  182.625 : 35.022259 +/- 4.762675 degrees
 offset at 60143.1000 :    0.12 +/-  0.42 mm
 offset at 60656.7000 :   -0.05 +/-  0.41 mm
 --> ./mom_files/LAKS_1_GGMWN.mom
-Total computing time: 7.00000 sec
+Total computing time: 6.00000 sec

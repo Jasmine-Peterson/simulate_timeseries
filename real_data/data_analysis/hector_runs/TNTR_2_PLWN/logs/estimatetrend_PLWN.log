@@ -68,4 +68,4 @@ amp  182.625 : 0.487814 +/- 0.205222 mm
 pha  182.625 : -1.064919 +/- 38.167632 degrees
 offset at 60297.0000 :    1.51 +/-  1.48 mm
 --> ./mom_files/TNTR_2_PLWN.mom
-Total computing time: 8.00000 sec
+Total computing time: 7.00000 sec

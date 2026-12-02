@@ -71,4 +71,4 @@ amp  182.625 : 0.208743 +/- 0.073108 mm
 pha  182.625 : 119.476829 +/- 48.293835 degrees
 offset at 56574.6000 :    0.58 +/-  0.39 mm
 --> ./mom_files/SCON_0_GGMWN.mom
-Total computing time: 13.00000 sec
+Total computing time: 12.00000 sec

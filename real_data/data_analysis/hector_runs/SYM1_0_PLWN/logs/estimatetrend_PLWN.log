@@ -67,4 +67,4 @@ sin  182.625 : -0.297487 +/- 0.071330 mm
 amp  182.625 : 0.338422 +/- 0.070387 mm
 pha  182.625 : -116.089373 +/- 12.548432 degrees
 --> ./mom_files/SYM1_0_PLWN.mom
-Total computing time: 8.00000 sec
+Total computing time: 5.00000 sec

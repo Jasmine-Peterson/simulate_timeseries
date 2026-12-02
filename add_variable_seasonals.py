@@ -9,9 +9,9 @@ for noise_file in sorted(paths.sim_noise_csv.glob("*.csv")):
 
     t = n_df["MJD"]
 
-    n_north = n_df["North"]
-    n_east = n_df["East"]
-    n_up = n_df["Up"]
+    n_north = n_df["N"]
+    n_east = n_df["E"]
+    n_up = n_df["U"]
 
     tvs_file = f"{paths.tvs_done_dir}/{site}_TVS.csv"
 

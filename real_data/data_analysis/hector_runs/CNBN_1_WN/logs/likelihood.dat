@@ -21,4 +21,4 @@ sin  182.625 : 0.407503 +/- 0.028101 mm
 amp  182.625 : 0.921988 +/- 0.028159 mm
 pha  182.625 : 26.260586 +/- 1.734428 degrees
 --> ./mom_files/CNBN_1_WN.mom
-Total computing time: 1.00000 sec
+Total computing time: 0.00000 sec

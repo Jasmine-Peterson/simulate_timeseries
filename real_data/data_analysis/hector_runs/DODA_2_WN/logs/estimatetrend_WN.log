@@ -53,4 +53,4 @@ offset at 59886.3000 :    1.35 +/-  0.96 mm
 offset at 59953.2000 :   -3.30 +/-  0.97 mm
 offset at 61266.4000 :   -2.90 +/-  0.92 mm
 --> ./mom_files/DODA_2_WN.mom
-Total computing time: 0.00000 sec
+Total computing time: 1.00000 sec

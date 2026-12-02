@@ -64,4 +64,4 @@ offset at 54738.6000 :    0.71 +/-  0.44 mm
 offset at 55827.1000 :    0.98 +/-  0.42 mm
 offset at 57258.1000 :    1.98 +/-  0.42 mm
 --> ./mom_files/TOW2_0_PL.mom
-Total computing time: 709.00000 sec
+Total computing time: 23.00000 sec

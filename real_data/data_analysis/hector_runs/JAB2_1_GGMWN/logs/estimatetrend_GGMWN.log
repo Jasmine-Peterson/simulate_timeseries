@@ -73,4 +73,4 @@ offset at 55631.2000 :   -1.68 +/-  0.64 mm
 offset at 57468.2000 :    7.77 +/-  0.96 mm
 offset at 59953.2000 :   -0.80 +/-  0.64 mm
 --> ./mom_files/JAB2_1_GGMWN.mom
-Total computing time: 29.00000 sec
+Total computing time: 18.00000 sec

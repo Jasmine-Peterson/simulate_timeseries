@@ -59,4 +59,4 @@ amp  182.625 : 0.546528 +/- 0.170067 mm
 pha  182.625 : -12.262882 +/- 21.266738 degrees
 offset at 57441.1000 :   -1.26 +/-  0.96 mm
 --> ./mom_files/RAVN_2_PL.mom
-Total computing time: 3.00000 sec
+Total computing time: 4.00000 sec

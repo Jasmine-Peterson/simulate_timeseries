@@ -59,4 +59,4 @@ sin  182.625 : -0.143516 +/- 0.250545 mm
 amp  182.625 : 0.355871 +/- 0.183371 mm
 pha  182.625 : -33.190143 +/- 79.858815 degrees
 --> ./mom_files/HERN_2_GGM.mom
-Total computing time: 6.00000 sec
+Total computing time: 4.00000 sec

@@ -58,4 +58,4 @@ sin  182.625 : -0.242002 +/- 0.260619 mm
 amp  182.625 : 0.395107 +/- 0.199362 mm
 pha  182.625 : -63.388863 +/- 86.752348 degrees
 --> ./mom_files/SYM1_2_PL.mom
-Total computing time: 2.00000 sec
+Total computing time: 1.00000 sec

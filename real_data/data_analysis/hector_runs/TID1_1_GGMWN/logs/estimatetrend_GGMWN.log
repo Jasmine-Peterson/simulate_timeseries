@@ -73,4 +73,4 @@ offset at 54950.7000 :   -0.71 +/-  0.61 mm
 offset at 57471.2000 :    0.89 +/-  0.61 mm
 offset at 57877.7000 :    0.01 +/-  0.61 mm
 --> ./mom_files/TID1_1_GGMWN.mom
-Total computing time: 197.00000 sec
+Total computing time: 52.00000 sec

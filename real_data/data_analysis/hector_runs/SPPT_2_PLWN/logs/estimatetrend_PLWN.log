@@ -70,4 +70,4 @@ amp  182.625 : 0.451909 +/- 0.213246 mm
 pha  182.625 : 21.984786 +/- 52.347520 degrees
 offset at 58716.1000 :   -0.97 +/-  1.09 mm
 --> ./mom_files/SPPT_2_PLWN.mom
-Total computing time: 5.00000 sec
+Total computing time: 4.00000 sec

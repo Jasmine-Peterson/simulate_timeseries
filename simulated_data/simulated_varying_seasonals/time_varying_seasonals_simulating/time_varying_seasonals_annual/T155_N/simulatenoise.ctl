@@ -1,0 +1,10 @@
+SimulationDir              /working/jasminep/simulate_training_data/simulated_data/simulated_varying_seasonals/time_varying_seasonals_simulating/time_varying_seasonals_annual/T155_N/
+SimulationLabel         T155_N
+NumberOfSimulations            1
+NumberOfPoints           9132
+SamplingPeriod          1.0
+NoiseModels           VaryingAnnual
+phi_fixed            0.9999
+TimeNoiseStart           0
+PhysicalUnit              mm
+RepeatableNoise          no

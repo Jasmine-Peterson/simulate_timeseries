@@ -58,4 +58,4 @@ sin  182.625 : -0.274935 +/- 0.059107 mm
 amp  182.625 : 0.324116 +/- 0.058520 mm
 pha  182.625 : -120.521971 +/- 10.725923 degrees
 --> ./mom_files/WGGA_0_PL.mom
-Total computing time: 4.00000 sec
+Total computing time: 3.00000 sec

@@ -72,4 +72,4 @@ offset at 59886.3000 :    2.75 +/-  0.61 mm
 offset at 59953.2000 :   -0.48 +/-  0.59 mm
 offset at 61266.4000 :   -0.08 +/-  0.52 mm
 --> ./mom_files/DODA_1_PLWN.mom
-Total computing time: 23.00000 sec
+Total computing time: 22.00000 sec

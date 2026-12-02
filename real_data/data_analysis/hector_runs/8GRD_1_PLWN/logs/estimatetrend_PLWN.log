@@ -69,4 +69,4 @@ sin  182.625 : 0.272489 +/- 0.165881 mm
 amp  182.625 : 1.285025 +/- 0.164257 mm
 pha  182.625 : 12.393070 +/- 7.431959 degrees
 --> ./mom_files/8GRD_1_PLWN.mom
-Total computing time: 4.00000 sec
+Total computing time: 3.00000 sec

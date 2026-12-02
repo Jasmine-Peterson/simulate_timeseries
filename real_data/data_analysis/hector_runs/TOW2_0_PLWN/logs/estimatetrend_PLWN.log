@@ -73,4 +73,4 @@ offset at 54738.6000 :    0.49 +/-  0.51 mm
 offset at 55827.1000 :    0.77 +/-  0.50 mm
 offset at 57258.1000 :    1.68 +/-  0.50 mm
 --> ./mom_files/TOW2_0_PLWN.mom
-Total computing time: 1762.00000 sec
+Total computing time: 53.00000 sec

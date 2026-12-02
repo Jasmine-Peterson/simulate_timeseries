@@ -27,4 +27,4 @@ offset at 54738.6000 :    1.39 +/-  0.10 mm
 offset at 55827.1000 :    1.47 +/-  0.09 mm
 offset at 57258.1000 :    2.95 +/-  0.09 mm
 --> ./mom_files/TOW2_0_WN.mom
-Total computing time: 22.00000 sec
+Total computing time: 1.00000 sec

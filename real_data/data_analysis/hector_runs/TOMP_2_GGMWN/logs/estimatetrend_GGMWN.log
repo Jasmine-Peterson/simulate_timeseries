@@ -70,4 +70,4 @@ pha  182.625 : -76.913587 +/- 23.477201 degrees
 offset at 57619.5000 :   -0.70 +/-  1.00 mm
 offset at 60110.1000 :    1.43 +/-  1.13 mm
 --> ./mom_files/TOMP_2_GGMWN.mom
-Total computing time: 13.00000 sec
+Total computing time: 14.00000 sec

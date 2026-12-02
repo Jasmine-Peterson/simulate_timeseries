@@ -75,4 +75,4 @@ offset at 54810.7000 :    1.23 +/-  0.50 mm
 offset at 57713.7000 :    0.79 +/-  0.47 mm
 offset at 59565.5000 :    3.67 +/-  0.50 mm
 --> ./mom_files/HOB2_0_PLWN.mom
-Total computing time: 100.00000 sec
+Total computing time: 78.00000 sec

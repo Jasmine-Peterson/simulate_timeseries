@@ -59,4 +59,4 @@ sin  182.625 : -0.242075 +/- 0.076849 mm
 amp  182.625 : 0.268528 +/- 0.074890 mm
 pha  182.625 : -70.783337 +/- 18.217253 degrees
 --> ./mom_files/KNCB_0_GGM.mom
-Total computing time: 5.00000 sec
+Total computing time: 4.00000 sec

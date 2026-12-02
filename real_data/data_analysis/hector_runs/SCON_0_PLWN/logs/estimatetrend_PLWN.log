@@ -71,4 +71,4 @@ amp  182.625 : 0.208732 +/- 0.073089 mm
 pha  182.625 : 119.512468 +/- 48.204155 degrees
 offset at 56574.6000 :    0.58 +/-  0.39 mm
 --> ./mom_files/SCON_0_PLWN.mom
-Total computing time: 7.00000 sec
+Total computing time: 9.00000 sec
